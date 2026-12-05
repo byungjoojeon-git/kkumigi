@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 0 560 640">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#e6f7ff"/></linearGradient></defs>
+<rect x="-80" y="0" width="560" height="640" fill="url(#sky)"/>
+<circle cx="400" cy="80" r="40" fill="#fff4a8"/>
+<ellipse cx="40" cy="90" rx="50" ry="18" fill="#fff"/><ellipse cx="80" cy="80" rx="34" ry="16" fill="#fff"/>
+<rect x="-80" y="400" width="560" height="140" fill="#4dabf7"/>
+<path d="M-80 410 Q-50 396 -20 410 T40 410 T100 410 T160 410 T220 410 T280 410 T340 410 T400 410 T460 410 L480 410 L480 420 L-80 420Z" fill="#a5d8ff"/>
+<path d="M-80 520 Q200 490 480 520 L480 640 L-80 640Z" fill="#ffe8b0"/>
+<polygon points="-30.0,574.0 -26.1,584.6 -14.8,585.1 -23.6,592.1 -20.6,602.9 -30.0,596.7 -39.4,602.9 -36.4,592.1 -45.2,585.1 -33.9,584.6" fill="#ff922b" /><circle cx="420" cy="600" r="12" fill="#ffc9c9"/>
+</svg>

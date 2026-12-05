@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="꾸미기">
+<meta name="theme-color" content="#ffe3f1">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+<title>나를 꾸며요</title>
+</head>
+<body>
+
+<!-- 꾸미기 화면 (늘 뒤에 깔려 있다) -->
+<div id="dress" class="screen on">
+  <header class="top">
+    <button class="btn" id="bHome">🏠 처음</button>
+    <button class="btn" id="bUndo">↩️ 되돌리기</button>
+    <div class="title">✨ 나를 꾸며요 ✨</div>
+    <button class="btn" id="bReset">🔄 처음 모습</button>
+    <button class="btn primary" id="bSave">📸 저장하기</button>
+  </header>
+  <main class="main">
+    <section class="stagebox">
+      <svg id="stage" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div id="sparks"></div>
+      <button class="btn retake" id="bFace">📷 얼굴 바꾸기</button>
+    </section>
+    <section class="panel">
+      <nav class="cats" id="cats"></nav>
+      <div class="items" id="items"></div>
+      <div class="colors" id="colors"></div>
+    </section>
+  </main>
+</div>
+
+<!-- 처음 화면 -->
+<div id="start" class="overlay on">
+  <div class="card startcard">
+    <h1>✨ 나를 꾸며요 ✨</h1>
+    <p class="sub">내 얼굴로 예쁘게 꾸며 봐요</p>
+    <div class="choices">
+      <button class="big primary" id="sCamera"><b>📷</b>사진 찍기</button>
+      <button class="big" id="sAlbum"><b>🖼️</b>앨범에서 고르기</button>
+      <button class="big" id="sCartoon"><b>🙂</b>그림 얼굴로 놀기</button>
+    </div>
+    <div class="more" id="sMore">
+      <button class="btn" id="sContinue">✨ 이어서 꾸미기</button>
+      <button class="btn" id="sRefit">✋ 얼굴 다시 맞추기</button>
+    </div>
+  </div>
+</div>
+
+<!-- 사진 찍기 -->
+<div id="camera" class="screen full">
+  <div class="bar"><button class="btn" id="cBack">← 돌아가기</button><div class="title">동그라미 안에 얼굴을 넣어요</div><span class="spacer"></span></div>
+  <div class="camarea">
+    <div class="camwrap">
+      <video id="video" playsinline muted autoplay></video>
+      <svg class="camguide" viewBox="0 0 300 400" preserveAspectRatio="none">
+        <path fill="rgba(60,30,80,.45)" fill-rule="evenodd" d="M0 0H300V400H0Z M45.65 200a104.35 120 0 1 0 208.7 0a104.35 120 0 1 0 -208.7 0Z"/>
+        <ellipse cx="150" cy="200" rx="104.35" ry="120" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="10 8"/>
+        <g fill="none" stroke="#ffd34d" stroke-width="2.5" opacity=".9">
+          <circle cx="107" cy="197.4" r="11"/><circle cx="193" cy="197.4" r="11"/>
+          <path d="M132 268 Q150 280 168 268" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <div class="count" id="count"></div>
+      <div class="flash" id="flash"></div>
+    </div>
+    <button class="shutter" id="cShot" aria-label="찰칵"></button>
+  </div>
+</div>
+
+<!-- 얼굴 맞추기 -->
+<div id="fit" class="screen full">
+  <div class="bar"><button class="btn" id="fBack">← 다시 고르기</button><div class="title">얼굴을 틀에 맞춰요</div><span class="spacer"></span></div>
+  <div class="fitmain">
+    <div class="fitarea">
+      <svg id="fitsvg" viewBox="20 6 360 330" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+        <defs><clipPath id="fitClip"><ellipse cx="200" cy="172" rx="80" ry="92"/></clipPath></defs>
+        <rect x="-500" y="-500" width="1400" height="1400" fill="#3b2a4a"/>
+        <image class="fitimg" opacity=".38" preserveAspectRatio="none"/>
+        <g clip-path="url(#fitClip)"><image class="fitimg" preserveAspectRatio="none"/></g>
+        <ellipse cx="200" cy="172" rx="80" ry="92" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 6"/>
+        <g fill="none" stroke="#ffd34d" stroke-width="2" opacity=".95" pointer-events="none">
+          <circle cx="167" cy="170" r="9"/><circle cx="233" cy="170" r="9"/>
+          <path d="M186 224 Q200 233 214 224" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fittools">
+      <p class="tip">노란 동그라미에 <b>눈</b>을,<br>노란 선에 <b>입</b>을 맞춰요<br><small>✌️ 두 손가락으로 크기·기울기</small></p>
+      <div class="row"><button class="btn" id="fIn">➕ 크게</button><button class="btn" id="fOut">➖ 작게</button></div>
+      <div class="row"><button class="btn" id="fRotL">↺ 왼쪽</button><button class="btn" id="fRotR">↻ 오른쪽</button></div>
+      <button class="btn primary done" id="fDone">✅ 다 됐어요</button>
+    </div>
+  </div>
+</div>
+
+<!-- 완성 그림 -->
+<div id="result" class="overlay">
+  <div class="card resultcard">
+    <h2>🎉 완성!</h2>
+    <img id="resultImg" alt="완성 그림">
+    <p class="tip">그림을 꾹 눌러도 사진에 저장할 수 있어요</p>
+    <div class="row"><button class="btn primary" id="rShare">📥 사진 앱에 저장</button><button class="btn" id="rClose">닫기</button></div>
+  </div>
+</div>
+
+<input type="file" id="fileAlbum" accept="image/*" hidden>
+<input type="file" id="fileCam" accept="image/*" capture="user" hidden>
+<div id="toast"></div>
+
+<script src="items/catalog.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

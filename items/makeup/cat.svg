@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<ellipse cx="200" cy="203" rx="7" ry="5" fill="#ff8fae"/>
+<g stroke="#4a3a3a" stroke-width="3" stroke-linecap="round" opacity=".8">
+ <line x1="164" y1="210" x2="122" y2="202"/><line x1="164" y1="218" x2="120" y2="220"/>
+ <line x1="236" y1="210" x2="278" y2="202"/><line x1="236" y1="218" x2="280" y2="220"/>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 0 560 640">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd6ea"/><stop offset="1" stop-color="#e5dbff"/></linearGradient></defs>
+<rect x="-80" y="0" width="560" height="640" fill="url(#sky)"/>
+<g fill="#d0bfff">
+ <rect x="-70" y="200" width="70" height="340"/><path d="M-80 200 L-35 120 L10 200Z" fill="#b197fc"/>
+ <rect x="400" y="200" width="70" height="340"/><path d="M390 200 L435 120 L480 200Z" fill="#b197fc"/>
+ <rect x="-10" y="300" width="420" height="240"/>
+ <rect x="-6" y="284" width="22" height="20"/><rect x="34" y="284" width="22" height="20"/><rect x="74" y="284" width="22" height="20"/><rect x="114" y="284" width="22" height="20"/><rect x="154" y="284" width="22" height="20"/><rect x="194" y="284" width="22" height="20"/><rect x="234" y="284" width="22" height="20"/><rect x="274" y="284" width="22" height="20"/><rect x="314" y="284" width="22" height="20"/><rect x="354" y="284" width="22" height="20"/><rect x="394" y="284" width="22" height="20"/>
+</g>
+<rect x="-50" y="260" width="22" height="34" rx="11" fill="#fff4a8"/><rect x="420" y="260" width="22" height="34" rx="11" fill="#fff4a8"/>
+<ellipse cx="40" cy="80" rx="50" ry="18" fill="#fff"/><ellipse cx="360" cy="60" rx="44" ry="16" fill="#fff"/>
+<ellipse cx="200" cy="660" rx="380" ry="130" fill="#ffc9de"/>
+<path transform="translate(-40 70) scale(1.2)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#fff"/><path transform="translate(440 50) scale(1.6)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#fff"/><path transform="translate(-20 330) scale(0.7)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#fff"/><path transform="translate(420 300) scale(0.9)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#fff"/><path transform="translate(380 140) scale(0.6)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#fff"/><path transform="translate(10 190) scale(0.5)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#fff"/>
+</svg>

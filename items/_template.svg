@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 그림 그릴 때 쓰는 밑그림. 이 위에 그리고, 다 그리면 아래 "밑그림" 묶음은 지운다. -->
+<g id="guide-delete-me" opacity=".35">
+ <rect x="164" y="488" width="26" height="116" rx="12" fill="#f6d2b6"/><rect x="210" y="488" width="26" height="116" rx="12" fill="#f6d2b6"/>
+ <ellipse cx="172" cy="606" rx="24" ry="12" fill="#c94f8a"/><ellipse cx="228" cy="606" rx="24" ry="12" fill="#c94f8a"/>
+ <rect x="100" y="296" width="28" height="144" rx="14" transform="rotate(12 114 300)" fill="#f6d2b6"/>
+ <rect x="272" y="296" width="28" height="144" rx="14" transform="rotate(-12 286 300)" fill="#f6d2b6"/>
+ <circle cx="86" cy="436" r="15" fill="#f6d2b6"/><circle cx="314" cy="436" r="15" fill="#f6d2b6"/>
+ <rect x="182" y="236" width="36" height="66" rx="12" fill="#f6d2b6"/>
+ <path d="M150 292 Q200 300 250 292 L262 380 L250 500 L150 500 L138 380Z" fill="#f6d2b6"/>
+ <ellipse cx="200" cy="172" rx="80" ry="92" fill="#f2c9a8" stroke="#999" stroke-dasharray="6 4"/>
+ <circle cx="167" cy="170" r="8" fill="#555"/><circle cx="233" cy="170" r="8" fill="#555"/>
+ <path d="M185 226 Q200 236 215 226" stroke="#a55" stroke-width="4" fill="none"/>
+ <circle cx="124" cy="200" r="4" fill="red"/><circle cx="276" cy="200" r="4" fill="red"/>
+</g>
+</svg>

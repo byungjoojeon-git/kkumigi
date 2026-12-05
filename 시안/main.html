@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>꾸미기 시안</title>
+<!-- 시안 전용. 주소 끝에 #A 또는 #B 를 붙여 두 방식을 본다. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1180px;height:820px;overflow:hidden;font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+ background:linear-gradient(135deg,#ffe3f1 0%,#efe2ff 55%,#dff1ff 100%);color:#5a3d6b}
+.top{height:76px;display:flex;align-items:center;padding:0 24px;gap:14px}
+.btn{height:54px;border-radius:27px;background:#fff;border:none;display:flex;align-items:center;gap:8px;
+ padding:0 22px;font-size:20px;font-weight:700;color:#7a4f93;box-shadow:0 4px 0 #e2c7f0}
+.title{flex:1;text-align:center;font-size:30px;font-weight:800;color:#d9468f;letter-spacing:1px}
+.save{background:#ff5fa2;color:#fff;box-shadow:0 4px 0 #d23d80}
+.main{display:flex;gap:20px;padding:4px 24px 24px;height:744px}
+.stage{width:600px;border-radius:32px;position:relative;overflow:hidden;
+ background:radial-gradient(circle at 50% 35%,#fff7fb 0%,#ffd6ea 60%,#ffc0dd 100%);box-shadow:0 6px 0 #f3a9cc}
+.stage .floor{position:absolute;left:0;right:0;bottom:0;height:110px;background:#ffb1d3;border-radius:50% 50% 0 0/30% 30% 0 0}
+.star{position:absolute;color:#fff;font-size:26px;opacity:.9}
+.doll{position:absolute;left:50%;top:22px;transform:translateX(-50%)}
+.photo{position:absolute;left:0;top:0}
+.badge{position:absolute;left:18px;top:16px;background:#7a4f93;color:#fff;border-radius:16px;padding:6px 14px;font-size:17px;font-weight:800}
+.hint{position:absolute;background:#fff;border-radius:18px;padding:10px 14px;font-size:16px;
+ font-weight:700;color:#9b5bbf;box-shadow:0 3px 0 #e8cdf3;line-height:1.35}
+.retake{position:absolute;left:22px;bottom:22px}
+.panel{flex:1;background:#fff;border-radius:32px;padding:18px;box-shadow:0 6px 0 #e3cdef;display:flex;flex-direction:column}
+.cats{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:10px}
+.cat{height:86px;border-radius:20px;background:#f7f0fb;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ font-size:15px;font-weight:700;color:#8a68a0;gap:4px}
+.cat svg{width:40px;height:40px}
+.cat.on{background:#ffe0ef;color:#d9468f;outline:4px solid #ff8cc0}
+.note{font-size:15px;font-weight:700;color:#b07cc8;margin:0 4px 8px}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;flex:1}
+.item{border-radius:24px;background:#fbf7fd;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ font-size:16px;font-weight:700;color:#8a68a0;position:relative;border:3px solid #f0e4f7}
+.item svg{width:88px;height:88px}
+.item.on{border:5px solid #ff6fae;background:#fff0f7}
+.item.on:after{content:"✓";position:absolute;right:10px;top:8px;width:30px;height:30px;border-radius:15px;background:#ff6fae;
+ color:#fff;font-size:20px;line-height:30px;text-align:center}
+.colors{display:flex;gap:12px;align-items:center;margin-top:14px;padding:10px 16px;background:#f7f0fb;border-radius:22px}
+.colors span{font-size:16px;font-weight:700;color:#8a68a0;margin-right:4px}
+.sw{width:44px;height:44px;border-radius:22px;border:4px solid #fff;box-shadow:0 0 0 2px #e3cdef}
+.sw.on{box-shadow:0 0 0 4px #ff6fae}
+</style></head><body>
+<div class="top">
+ <button class="btn">🏠 처음</button>
+ <button class="btn">↩️ 되돌리기</button>
+ <div class="title">✨ 나를 꾸며요 ✨</div>
+ <button class="btn">🔄 처음 모습</button>
+ <button class="btn save">📸 저장하기</button>
+</div>
+<div class="main">
+ <div class="stage" id="stage"></div>
+ <div class="panel">
+  <div class="cats" id="cats"></div>
+  <div class="note">💡 화장은 여러 개를 같이 할 수 있어요</div>
+  <div class="items" id="items"></div>
+  <div class="colors"><span>립스틱 색</span>
+   <div class="sw on" style="background:#ff5c8a"></div><div class="sw" style="background:#e8344e"></div>
+   <div class="sw" style="background:#ff8a6b"></div><div class="sw" style="background:#ffa3c4"></div>
+   <div class="sw" style="background:#c06bd8"></div><div class="sw" style="background:#ffd34d"></div>
+  </div>
+ </div>
+</div>
+<script>
+const MODE=(location.hash||"#A").slice(1);
+const SKIN="#f6d2b6";
+const starPath=(x,y,s,fill)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="${fill}"/>`;
+const heart=(x,y,s,fill)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 10 L-11 -1 A6 6 0 0 1 0 -7 A6 6 0 0 1 11 -1Z" fill="${fill}"/>`;
+function pearlArc(x0,w,y0,dip,r,colorFn){let s="";for(let i=0;i<=12;i++){const t=i/12;
+ s+=`<circle cx="${x0+w*t}" cy="${y0+dip*Math.sin(Math.PI*t)}" r="${r}" fill="${colorFn(i)}" stroke="#d9cfc0" stroke-width="1.5"/>`}return s}
+
+/* ---------- A안: 인형 몸 + 얼굴 사진 ---------- */
+function stageA(){
+ let dots="";
+ [[150,450],[200,470],[250,450],[120,520],[175,530],[230,530],[285,520],[200,410]].forEach(([x,y])=>dots+=`<circle cx="${x}" cy="${y}" r="7" fill="#fff" opacity=".85"/>`);
+ const doll=`
+<defs>
+ <clipPath id="face"><ellipse cx="200" cy="172" rx="80" ry="92"/></clipPath>
+ <linearGradient id="photo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd9e6"/><stop offset="1" stop-color="#b8c6d6"/></linearGradient>
+ <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4a2e"/><stop offset="1" stop-color="#5c3420"/></linearGradient>
+ <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8cc0"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+</defs>
+<path d="M200 58 C88 58 92 160 98 250 C104 330 92 372 122 384 L278 384 C308 372 296 330 302 250 C308 160 312 58 200 58Z" fill="url(#hair)"/>
+<rect x="164" y="545" width="26" height="60" rx="10" fill="${SKIN}"/><rect x="210" y="545" width="26" height="60" rx="10" fill="${SKIN}"/>
+<ellipse cx="172" cy="608" rx="24" ry="12" fill="#c94f8a"/><ellipse cx="228" cy="608" rx="24" ry="12" fill="#c94f8a"/>
+<rect x="100" y="300" width="28" height="140" rx="14" fill="${SKIN}" transform="rotate(12 114 300)"/>
+<rect x="272" y="300" width="28" height="140" rx="14" fill="${SKIN}" transform="rotate(-12 286 300)"/>
+<rect x="182" y="240" width="36" height="55" rx="10" fill="${SKIN}"/>
+<path d="M148 292 Q200 312 252 292 L264 382 L338 556 Q200 590 62 556 L136 382Z" fill="url(#dress)"/>
+${dots}
+<rect x="134" y="372" width="132" height="20" rx="8" fill="#fff4a8"/>
+<path d="M200 382 L176 366 L176 398Z M200 382 L224 366 L224 398Z" fill="#ffd34d"/><circle cx="200" cy="382" r="8" fill="#ffb400"/>
+<ellipse cx="140" cy="304" rx="32" ry="26" fill="#ffa6cf"/><ellipse cx="260" cy="304" rx="32" ry="26" fill="#ffa6cf"/>
+${pearlArc(158,84,290,28,6.5,()=>"#f8f5ee")}
+<path d="M200 322 l7 14 15 2 -11 10 3 15 -14 -7 -14 7 3 -15 -11 -10 15 -2z" fill="#ffd34d" stroke="#e0a800" stroke-width="2"/>
+<g clip-path="url(#face)">
+ <rect x="110" y="70" width="180" height="210" fill="url(#photo)"/>
+ <ellipse cx="200" cy="180" rx="74" ry="86" fill="#f2c9a8"/>
+ <!-- 화장: 눈 화장 -->
+ <ellipse cx="172" cy="168" rx="17" ry="10" fill="#b98cff" opacity=".55"/><ellipse cx="228" cy="168" rx="17" ry="10" fill="#b98cff" opacity=".55"/>
+ <ellipse cx="172" cy="178" rx="8" ry="10" fill="#3b2a24"/><ellipse cx="228" cy="178" rx="8" ry="10" fill="#3b2a24"/>
+ <circle cx="175" cy="175" r="3" fill="#fff"/><circle cx="231" cy="175" r="3" fill="#fff"/>
+ <!-- 화장: 볼터치 -->
+ <ellipse cx="156" cy="208" rx="17" ry="11" fill="#ff7fa3" opacity=".6"/><ellipse cx="244" cy="208" rx="17" ry="11" fill="#ff7fa3" opacity=".6"/>
+ <!-- 화장: 립스틱 -->
+ <path d="M180 220 Q190 214 200 219 Q210 214 220 220 Q210 236 200 236 Q190 236 180 220Z" fill="#ff5c8a"/>
+ <path d="M188 222 Q196 226 204 223" stroke="#fff" stroke-width="2.5" fill="none" opacity=".7" stroke-linecap="round"/>
+ <!-- 화장: 반짝이 -->
+ ${starPath(146,182,.8,"#fff")}${starPath(254,184,.9,"#fff")}${starPath(150,232,.5,"#fff7b0")}${starPath(250,236,.55,"#fff7b0")}
+</g>
+<ellipse cx="200" cy="172" rx="80" ry="92" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M116 156 C112 70 288 70 284 156 C268 122 246 124 232 104 C214 134 174 132 164 112 C150 136 130 140 116 156Z" fill="url(#hair)"/>
+<g transform="translate(262 82) rotate(18)"><path d="M0 0 L-34 -20 L-34 20Z M0 0 L34 -20 L34 20Z" fill="#ff4f8b"/><circle r="10" fill="#e0306f"/></g>
+<g fill="#ffd34d" stroke="#e0a800" stroke-width="2">
+ <line x1="121" y1="198" x2="121" y2="214" stroke="#e0a800"/><line x1="279" y1="198" x2="279" y2="214" stroke="#e0a800"/>
+ <circle cx="121" cy="196" r="4"/><circle cx="279" cy="196" r="4"/></g>
+${heart(121,226,1,"#ff4f8b")}${heart(279,226,1,"#ff4f8b")}`;
+ return `<div class="floor"></div>
+ <div class="star" style="left:40px;top:70px">✦</div><div class="star" style="left:520px;top:40px;font-size:34px">✦</div>
+ <div class="star" style="left:80px;top:330px;font-size:18px">✦</div><div class="star" style="left:500px;top:300px;font-size:20px">✦</div>
+ <svg class="doll" width="440" height="690" viewBox="0 0 400 640">${doll}</svg>
+ <div class="badge">A안 · 인형 몸에 얼굴</div>
+ <div class="hint" style="right:22px;top:96px">📷 아이 얼굴 사진이<br>이 틀 안에 들어가요</div>
+ <button class="btn retake">📷 얼굴 다시 찍기</button>`;
+}
+
+/* ---------- B안: 찍은 사진 위에 붙이기 ---------- */
+function stageB(){
+ const C={x:300,y:300};
+ const svg=`
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe7da"/><stop offset="1" stop-color="#ddd2c2"/></linearGradient>
+ <linearGradient id="skinB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4cfb1"/><stop offset="1" stop-color="#e2b391"/></linearGradient>
+ <clipPath id="shirt"><path d="M60 716 C70 590 150 525 240 508 L360 508 C450 525 530 590 540 716Z"/></clipPath>
+</defs>
+<rect width="600" height="716" fill="url(#wall)"/>
+<rect x="400" y="70" width="160" height="200" rx="6" fill="#cfe4f2" stroke="#fff" stroke-width="10"/>
+<line x1="480" y1="70" x2="480" y2="270" stroke="#fff" stroke-width="8"/>
+<rect x="30" y="250" width="120" height="12" fill="#c7b59c"/><rect x="45" y="205" width="22" height="45" fill="#9fc5a8"/><rect x="75" y="215" width="30" height="35" fill="#e8a6a6"/>
+<!-- 뒷머리 -->
+<path d="M300 140 C170 140 165 260 172 360 C176 440 168 500 190 520 L410 520 C432 500 424 440 428 360 C435 260 430 140 300 140Z" fill="#2f231d"/>
+<!-- 원래 옷(티셔츠) -->
+<path d="M60 716 C70 590 150 525 240 508 L360 508 C450 525 530 590 540 716Z" fill="#7d97b8"/>
+<g clip-path="url(#shirt)" stroke="#e9eef5" stroke-width="12">${[560,600,640,680].map(y=>`<line x1="0" y1="${y}" x2="600" y2="${y}"/>`).join("")}</g>
+<rect x="262" y="420" width="76" height="100" rx="24" fill="#e6b896"/>
+<path d="M262 505 Q300 530 338 505" stroke="#5f7a9c" stroke-width="10" fill="none"/>
+<!-- 얼굴 -->
+<ellipse cx="190" cy="330" rx="16" ry="24" fill="#e6b896"/><ellipse cx="410" cy="330" rx="16" ry="24" fill="#e6b896"/>
+<ellipse cx="300" cy="312" rx="112" ry="132" fill="url(#skinB)"/>
+<path d="M240 282 Q258 272 276 282" stroke="#3a2a22" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M324 282 Q342 272 360 282" stroke="#3a2a22" stroke-width="5" fill="none" stroke-linecap="round"/>
+<!-- 화장: 눈 화장 -->
+<ellipse cx="258" cy="300" rx="22" ry="11" fill="#b98cff" opacity=".45"/><ellipse cx="342" cy="300" rx="22" ry="11" fill="#b98cff" opacity=".45"/>
+<path d="M240 310 Q258 296 276 310 Q258 320 240 310Z" fill="#fff"/><path d="M324 310 Q342 296 360 310 Q342 320 324 310Z" fill="#fff"/>
+<circle cx="258" cy="309" r="8" fill="#3a2a22"/><circle cx="342" cy="309" r="8" fill="#3a2a22"/>
+<circle cx="261" cy="306" r="2.5" fill="#fff"/><circle cx="345" cy="306" r="2.5" fill="#fff"/>
+<path d="M296 330 Q300 350 292 356 Q300 360 308 356" stroke="#c99677" stroke-width="3" fill="none" stroke-linecap="round"/>
+<!-- 화장: 볼터치 -->
+<ellipse cx="238" cy="358" rx="26" ry="15" fill="#ff7fa3" opacity=".4"/><ellipse cx="362" cy="358" rx="26" ry="15" fill="#ff7fa3" opacity=".4"/>
+<!-- 화장: 립스틱 -->
+<path d="M276 385 Q288 378 300 383 Q312 378 324 385 Q312 402 300 402 Q288 402 276 385Z" fill="#ff5c8a" opacity=".9"/>
+${starPath(225,322,.9,"#fff")}${starPath(376,324,1,"#fff")}${starPath(230,398,.55,"#fff7b0")}
+<!-- 앞머리 -->
+<path d="M188 280 C175 150 425 150 412 280 C395 230 360 215 330 200 C300 230 250 230 230 210 C215 240 198 250 188 280Z" fill="#2f231d"/>
+<!-- 스티커: 옷 (원래 티셔츠 위에 덮임) -->
+<path d="M200 570 Q300 592 400 570 L455 716 L145 716Z" fill="#ff7eb6" opacity=".97"/>
+${[[230,640],[300,660],[370,640],[265,700],[335,700]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#fff" opacity=".85"/>`).join("")}
+<!-- 스티커: 왕관 -->
+<g transform="translate(300 150) rotate(-6)"><path d="M-62 30 L-50 -22 L-24 6 L0 -34 L24 6 L50 -22 L62 30Z" fill="#ffd34d" stroke="#e0a800" stroke-width="3"/>
+ <circle cx="-50" cy="-24" r="6" fill="#ff4f8b"/><circle cx="0" cy="-36" r="7" fill="#8fd3ff"/><circle cx="50" cy="-24" r="6" fill="#7ee0a8"/></g>
+<!-- 스티커: 귀걸이 -->
+<g stroke="#e0a800" stroke-width="2"><line x1="190" y1="352" x2="190" y2="368"/><line x1="410" y1="352" x2="410" y2="368"/></g>
+${heart(190,380,1.1,"#ff4f8b")}${heart(410,380,1.1,"#ff4f8b")}
+<!-- 스티커: 목걸이 (지금 고른 것: 손잡이 표시) -->
+${pearlArc(240,120,510,40,7,()=>"#f8f5ee")}
+<path d="M300 556 l8 16 17 2 -12 12 3 17 -16 -8 -16 8 3 -17 -12 -12 17 -2z" fill="#ffd34d" stroke="#e0a800" stroke-width="2"/>
+<rect x="226" y="494" width="148" height="122" rx="8" fill="none" stroke="#ff4f8b" stroke-width="3" stroke-dasharray="9 7"/>
+<circle cx="226" cy="494" r="17" fill="#ff4f8b"/><text x="226" y="501" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">×</text>
+<circle cx="374" cy="494" r="17" fill="#fff" stroke="#ff4f8b" stroke-width="3"/><text x="374" y="501" text-anchor="middle" font-size="19" fill="#ff4f8b">↻</text>
+<circle cx="374" cy="616" r="11" fill="#fff" stroke="#ff4f8b" stroke-width="3"/><circle cx="226" cy="616" r="11" fill="#fff" stroke="#ff4f8b" stroke-width="3"/>
+`;
+ return `<svg class="photo" width="600" height="716" viewBox="0 0 600 716">${svg}</svg>
+ <div class="badge">B안 · 찍은 사진 위에</div>
+ <div class="hint" style="right:16px;top:300px">👆 끌어서 옮기고<br>✌️ 두 손가락으로<br>크기 바꾸기</div>
+ <button class="btn retake">📷 다시 찍기</button>`;
+}
+document.getElementById("stage").innerHTML = MODE==="B" ? stageB() : stageA();
+
+/* ---------- 오른쪽 고르는 칸 (두 안 공통) ---------- */
+const cats=[
+ ["머리",`<path d="M22 6C8 6 7 20 8 34h6c0-10 2-18 8-20 6 2 8 10 8 20h6c1-14 0-28-14-28z" fill="#7a4a2e"/><circle cx="22" cy="22" r="9" fill="#f6d2b6"/>`],
+ ["옷",`<path d="M15 6h14l3 8-4 2 6 22H10l6-22-4-2z" fill="#ff8cc0"/>`],
+ ["화장",`<rect x="15" y="22" width="14" height="18" rx="2" fill="#ffd34d"/><path d="M16 22V12l12-6v16z" fill="#ff5c8a"/>`],
+ ["목걸이",`<path d="M8 10q14 22 28 0" stroke="#d9cfc0" stroke-width="4" fill="none" stroke-dasharray="1 4" stroke-linecap="round"/><path d="M22 26l3 6 6 1-5 4 1 6-5-3-5 3 1-6-5-4 6-1z" fill="#ffd34d"/>`],
+ ["귀걸이",`<circle cx="22" cy="10" r="3" fill="#e0a800"/><line x1="22" y1="12" x2="22" y2="22" stroke="#e0a800" stroke-width="2"/><path d="M22 38l-10-10a6 6 0 0 1 10-6a6 6 0 0 1 10 6z" fill="#ff4f8b"/>`],
+ ["장식",`<path d="M6 30l6-18 10 10 10-10 6 18z" fill="#ffd34d"/><circle cx="12" cy="11" r="3" fill="#ff4f8b"/><circle cx="32" cy="11" r="3" fill="#8fd3ff"/>`],
+ ["배경",`<rect x="5" y="8" width="34" height="28" rx="6" fill="#8fd3ff"/><circle cx="14" cy="17" r="4" fill="#fff4a8"/><path d="M5 32l12-10 8 6 6-4 8 8v4H5z" fill="#7ee0a8"/>`]];
+document.getElementById("cats").innerHTML=cats.map((c,i)=>`<div class="cat ${i==2?'on':''}"><svg viewBox="0 0 44 44">${c[1]}</svg>${c[0]}</div>`).join("");
+const items=[
+ ["볼터치",`<circle cx="50" cy="50" r="36" fill="#f3e6ee" stroke="#e3cbd9" stroke-width="3"/><circle cx="50" cy="50" r="25" fill="#ff8fae"/><ellipse cx="42" cy="42" rx="8" ry="5" fill="#fff" opacity=".5"/>`,1],
+ ["립스틱",`<rect x="38" y="52" width="24" height="36" rx="4" fill="#ffd34d"/><rect x="40" y="44" width="20" height="10" fill="#e0a800"/><path d="M41 44V22l18-10v32z" fill="#ff5c8a"/>`,1],
+ ["눈 화장",`<rect x="16" y="26" width="68" height="48" rx="10" fill="#f3e6ee" stroke="#e3cbd9" stroke-width="3"/><circle cx="35" cy="42" r="9" fill="#b98cff"/><circle cx="65" cy="42" r="9" fill="#8fd3ff"/><circle cx="35" cy="60" r="9" fill="#ffb3c6"/><circle cx="65" cy="60" r="9" fill="#ffd34d"/>`,1],
+ ["반짝이",`${starPath(38,40,2,"#ffd34d")}${starPath(66,62,1.4,"#ff8cc0")}${starPath(68,30,.9,"#8fd3ff")}${starPath(32,72,.8,"#b98cff")}`,1],
+ ["하트 스티커",`${heart(50,52,3,"#ff4f8b")}<ellipse cx="38" cy="40" rx="6" ry="4" fill="#fff" opacity=".6"/>`,0],
+ ["고양이 수염",`<path d="M50 44l-9 -8h18z" fill="#ff8fae"/><g stroke="#5a3d6b" stroke-width="3" stroke-linecap="round"><line x1="40" y1="48" x2="14" y2="42"/><line x1="40" y1="54" x2="14" y2="56"/><line x1="60" y1="48" x2="86" y2="42"/><line x1="60" y1="54" x2="86" y2="56"/></g>`,0],
+ ["무지개 그림",["#ff6b6b","#ffd43b","#69db7c","#4dabf7"].map((c,i)=>`<path d="M${18+i*7} 66 A${32-i*7} ${32-i*7} 0 0 1 ${82-i*7} 66" stroke="${c}" stroke-width="7" fill="none"/>`).join(""),0],
+ ["다 지우기",`<g transform="rotate(-30 50 50)"><rect x="22" y="38" width="56" height="26" rx="6" fill="#8fd3ff"/><rect x="22" y="38" width="22" height="26" rx="6" fill="#ff8fae"/></g>`,0],
+ ["더 생겨요",`<text x="50" y="62" text-anchor="middle" font-size="34">🔒</text>`,0]];
+document.getElementById("items").innerHTML=items.map(it=>`<div class="item ${it[2]?'on':''}"><svg viewBox="0 0 100 100">${it[1]}</svg>${it[0]}</div>`).join("");
+</script>
+</body></html>
