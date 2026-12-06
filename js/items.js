@@ -50,9 +50,27 @@ export function parts(cat, it, prefix) {
   return { back: fix(p.back), front: fix(p.front), ok: p.ok };
 }
 
+// 색 목록에 "rainbow" 를 넣으면 무지개색 (위에서 아래로 빨주노초파보)
+export const RAINBOW = ["#ff6b6b", "#ffa94d", "#ffd43b", "#69db7c", "#4dabf7", "#9775fa"];
+let rainbowId = 0;
+function paintRainbow(el) {
+  // 저장할 때 무리(그룹)마다 따로 그리므로, 무지개 정의를 그 그룹 안에 넣는다
+  const host = el instanceof SVGElement ? el : el.querySelector("svg");
+  if (!host) return;
+  host.querySelectorAll("defs[data-rainbow]").forEach((d) => d.remove());
+  const id = `rb${++rainbowId}`;
+  const grad = (suffix, amt) => `<linearGradient id="${id}${suffix}" gradientUnits="userSpaceOnUse" x1="0" y1="50" x2="0" y2="400">${
+    RAINBOW.map((c, i) => `<stop offset="${(i / (RAINBOW.length - 1)).toFixed(2)}" stop-color="${amt ? shade(c, amt) : c}"/>`).join("")}</linearGradient>`;
+  host.insertAdjacentHTML("afterbegin", `<defs data-rainbow="1">${grad("", 0)}${grad("d", -0.22)}${grad("l", 0.4)}</defs>`);
+  el.querySelectorAll(".c").forEach((n) => n.setAttribute("fill", `url(#${id})`));
+  el.querySelectorAll(".cd").forEach((n) => n.setAttribute("fill", `url(#${id}d)`));
+  el.querySelectorAll(".cl").forEach((n) => n.setAttribute("fill", `url(#${id}l)`));
+}
+
 // class="c" 는 고른 색, "cd" 는 조금 어둡게, "cl" 은 밝게
 export function recolor(el, color) {
   if (!color) return;
+  if (color === "rainbow") return paintRainbow(el);
   el.querySelectorAll(".c").forEach((n) => n.setAttribute("fill", color));
   el.querySelectorAll(".cd").forEach((n) => n.setAttribute("fill", shade(color, -0.22)));
   el.querySelectorAll(".cl").forEach((n) => n.setAttribute("fill", shade(color, 0.4)));

@@ -1,4 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
-<g transform="translate(89 416) rotate(12)"><path class="c" fill="#ffc928" d="M-17 -2 Q0 8 17 -2 L17 4 Q0 14 -17 4Z"/><path d="M-11 2 Q0 8 11 2" stroke="#fff" stroke-width="1.8" fill="none" opacity=".7"/></g>
-<g transform="matrix(-1 0 0 1 400 0)"><g transform="translate(89 416) rotate(12)"><path class="c" fill="#ffc928" d="M-17 -2 Q0 8 17 -2 L17 4 Q0 14 -17 4Z"/><path d="M-11 2 Q0 8 11 2" stroke="#fff" stroke-width="1.8" fill="none" opacity=".7"/></g></g>
+<g transform="translate(101 418) rotate(3) scale(.82 1)"><path class="c" fill="#ffc928" d="M-17 -2 Q0 8 17 -2 L17 4 Q0 14 -17 4Z"/><path d="M-11 2 Q0 8 11 2" stroke="#fff" stroke-width="1.8" fill="none" opacity=".7"/></g>
+<g transform="matrix(-1 0 0 1 400 0)"><g transform="translate(101 418) rotate(3) scale(.82 1)"><path class="c" fill="#ffc928" d="M-17 -2 Q0 8 17 -2 L17 4 Q0 14 -17 4Z"/><path d="M-11 2 Q0 8 11 2" stroke="#fff" stroke-width="1.8" fill="none" opacity=".7"/></g></g>
 </svg>

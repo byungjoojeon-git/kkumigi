@@ -6,8 +6,7 @@
 <path class="cl" fill="#ffe08a" opacity=".85" d="M138 380 L262 380 L294 462 Q270 488 246 468 Q224 496 200 474 Q176 496 154 468 Q130 488 106 462Z"/>
 <path class="cd" fill="#d9a12a" opacity=".4" d="M106 462 Q130 488 154 468 Q176 496 200 474 Q224 496 246 468 Q270 488 294 462 L294 468 Q270 494 246 474 Q224 502 200 480 Q176 502 154 474 Q130 494 106 468Z"/>
 <circle class="cd" fill="#d9a12a" cx="154" cy="470" r="6"/><circle class="cd" fill="#d9a12a" cx="246" cy="470" r="6"/>
-<path class="c" fill="#ffc83d" d="M108 304 Q130 296 154 306 L152 330 Q130 320 106 328Z M292 304 Q270 296 246 306 L248 330 Q270 320 294 328Z"/>
-<path class="cd" fill="#d9a12a" opacity=".5" d="M106 322 Q130 314 152 324 L152 330 Q130 320 106 328Z M294 322 Q270 314 248 324 L248 330 Q270 320 294 328Z"/>
+<g id="sl"><path class="c" fill="#ffc83d" d="M150 306 Q120 302 92 318 L88 342 Q116 330 148 336Z"/><path class="cd" fill="#d9a12a" opacity=".5" d="M89 335 Q116 323 148 329 L148 336 Q116 330 88 342Z"/><path d="M93 319 Q120 304 150 307" stroke="#fff3c4" stroke-width="3" fill="none" stroke-linecap="round"/></g><use href="#sl" transform="matrix(-1 0 0 1 400 0)"/>
 <path class="c" fill="#ffc83d" d="M148 306 Q200 314 252 306 L262 380 L200 412 L138 380Z"/>
 <path class="cd" fill="#d9a12a" opacity=".4" d="M190 312 L210 312 L206 404 L200 408 L194 404Z"/>
 <path d="M148 306 Q200 314 252 306" stroke="#fff3c4" stroke-width="4" fill="none"/>

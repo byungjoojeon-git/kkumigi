@@ -7,9 +7,7 @@
 <path fill="#3b5bdb" d="M150 292 L172 296 L176 322 L224 322 L228 296 L250 292 L262 380 L256 402 L144 402 L138 380Z"/>
 <path fill="#ff6b6b" d="M176 322 L224 322 L222 330 L178 330Z"/>
 <path d="M188 340 L212 352 M212 340 L188 352 M188 360 L212 372 M212 360 L188 372" stroke="#ff6b6b" stroke-width="2.5" stroke-linecap="round"/>
-<ellipse fill="#4c6ef5" cx="140" cy="306" rx="32" ry="26"/><ellipse fill="#4c6ef5" cx="260" cy="306" rx="32" ry="26"/>
-<ellipse fill="#ff6b6b" cx="130" cy="300" rx="5" ry="13" transform="rotate(-20 130 300)"/><ellipse fill="#ff6b6b" cx="148" cy="306" rx="5" ry="13" transform="rotate(10 148 306)"/>
-<ellipse fill="#ff6b6b" cx="270" cy="300" rx="5" ry="13" transform="rotate(20 270 300)"/><ellipse fill="#ff6b6b" cx="252" cy="306" rx="5" ry="13" transform="rotate(-10 252 306)"/>
+<g id="pf"><path fill="#4c6ef5" d="M156 291 C130 276 90 281 87 312 C85 335 106 345 126 337 C138 332 146 320 150 310Z"/><ellipse fill="#ff6b6b" cx="104" cy="306" rx="5" ry="13" transform="rotate(-25 104 306)"/><ellipse fill="#ff6b6b" cx="124" cy="308" rx="5" ry="13" transform="rotate(5 124 308)"/><path d="M90 326 C98 342 114 344 130 334" stroke="#ff6b6b" stroke-width="3" fill="none" stroke-linecap="round"/></g><use href="#pf" transform="matrix(-1 0 0 1 400 0)"/>
 <path fill="#ff6b6b" d="M144 398 Q200 406 256 398 L256 408 Q200 416 144 408Z"/>
 <path fill="#ff6b6b" d="M200 404 L182 394 L182 416Z M200 404 L218 394 L218 416Z"/><circle cx="200" cy="404" r="5" fill="#e03131"/>
 </svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 0 560 640">
+<!-- 놀이공원 -->
+<defs><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd8a8"/><stop offset="1" stop-color="#ffdeeb"/></linearGradient></defs>
+<rect x="-80" y="0" width="560" height="640" fill="url(#p)"/>
+<g transform="translate(410 250)"><circle r="110" fill="none" stroke="#b197fc" stroke-width="8"/><circle r="16" fill="#9775fa"/>
+<g stroke="#d0bfff" stroke-width="4"><path d="M0 -110 L0 110 M-110 0 L110 0 M-78 -78 L78 78 M-78 78 L78 -78"/></g>
+<g><rect x="-12" y="-122" width="24" height="20" rx="6" fill="#ff6b6b"/><rect x="98" y="-10" width="24" height="20" rx="6" fill="#4dabf7"/><rect x="-12" y="102" width="24" height="20" rx="6" fill="#ffd43b"/><rect x="-122" y="-10" width="24" height="20" rx="6" fill="#69db7c"/><rect x="66" y="-90" width="24" height="20" rx="6" fill="#ff8cc0"/><rect x="66" y="68" width="24" height="20" rx="6" fill="#ffa94d"/><rect x="-90" y="68" width="24" height="20" rx="6" fill="#74c0fc"/><rect x="-90" y="-90" width="24" height="20" rx="6" fill="#da77f2"/></g>
+<path d="M-10 0 L-60 290 M10 0 L60 290" stroke="#9775fa" stroke-width="8"/></g>
+<g transform="translate(-20 330)"><path d="M-60 0 L0 -60 L60 0Z" fill="#ff6b6b"/><path d="M-30 0 L0 -60 L30 0Z" fill="#fff"/><rect x="-52" y="0" width="104" height="10" fill="#ffd43b"/><path d="M-40 10 L-40 200 M0 10 L0 200 M40 10 L40 200" stroke="#ffc9c9" stroke-width="6"/></g>
+<g><path d="M-50 160 L-40 260" stroke="#868e96" stroke-width="1.5"/><ellipse cx="-50" cy="140" rx="18" ry="22" fill="#ff6b6b"/><path d="M-10 150 L-30 270" stroke="#868e96" stroke-width="1.5"/><ellipse cx="-10" cy="128" rx="18" ry="22" fill="#4dabf7"/><path d="M-30 110 L-35 270" stroke="#868e96" stroke-width="1.5"/><ellipse cx="-30" cy="90" rx="18" ry="22" fill="#ffd43b"/></g>
+<g stroke="#ff8cc0" stroke-width="2" fill="none"><path d="M-80 30 Q60 70 200 40 Q340 70 480 30"/></g>
+<g><path d="M-60 40 l10 24 l10 -22Z" fill="#ff6b6b"/><path d="M-10 54 l10 24 l10 -22Z" fill="#ffd43b"/><path d="M40 62 l10 24 l10 -22Z" fill="#4dabf7"/><path d="M340 62 l10 24 l10 -22Z" fill="#69db7c"/><path d="M390 54 l10 24 l10 -22Z" fill="#b197fc"/><path d="M440 40 l10 24 l10 -22Z" fill="#ff8cc0"/></g>
+<path d="M-80 540 Q200 510 480 540 L480 640 L-80 640Z" fill="#b2f2bb"/>
+<g transform="translate(440 590)"><circle cy="-30" r="20" fill="#ffc9e3"/><circle cx="-10" cy="-38" r="10" fill="#ffdeeb"/><path d="M-8 -14 L0 30 L8 -14Z" fill="#f08c00"/></g>
+</svg>

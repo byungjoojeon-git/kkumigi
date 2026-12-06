@@ -1,7 +1,7 @@
 // 화면 흐름: 처음 → (사진 찍기 / 앨범) → 얼굴 맞추기 → 꾸미기 → 저장
 import { $, $$, esc, toast } from "./util.js";
 import { FACE } from "./doll.js";
-import { loadAll, thumbSVG, recolor, colorKey, colorList, colorOf } from "./items.js";
+import { loadAll, thumbSVG, recolor, colorKey, colorList, colorOf, RAINBOW } from "./items.js";
 import { state, initState, snapshot, undo, save, saveFace, resetLook } from "./state.js";
 import { buildStage, renderStage, exportCanvas, sampleSkin } from "./stage.js";
 import { startCamera, stopCamera, capture, fileToImage, SHOT } from "./camera.js";
@@ -86,7 +86,7 @@ function renderColors(cat) {
   const cur = colorOf(state, cat, it);
   const label = it ? `${it.name} 색` : `${cat.name} 색`;
   box.innerHTML = `<span>${esc(label)}</span>` + list.map((c) =>
-    `<button class="sw${c === cur ? " on" : ""}" data-color="${c}" style="background:${c}" aria-label="색"></button>`).join("");
+    `<button class="sw${c === cur ? " on" : ""}" data-color="${c}" style="background:${c === "rainbow" ? `linear-gradient(${RAINBOW.join(",")})` : c}" aria-label="색"></button>`).join("");
   box.dataset.item = it ? it.id : "";
 }
 

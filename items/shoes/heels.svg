@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 높은 뾰족구두: 옆에서 본 모양. 앞코는 바깥쪽, 가는 굽은 발뒤꿈치 아래 (왼쪽만 그리고 오른쪽은 거울 복제) -->
+<g id="hl">
+<path class="cd" fill="#a81d3a" d="M182 606 L191 606 L189.5 632 L186 632Z"/>
+<path class="c" fill="#e8344e" d="M165 595 L191 595 L192 610 Q175 611 161 625 L145 626 Q140 621 149 615 Q160 607 165 595Z"/>
+<path class="cl" fill="#f5a3b0" d="M167 597 L189 597 L189 602 Q178 600 167 602Z"/>
+<path d="M150 619 Q158 612 166 606" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".6"/>
+<path fill="#fff" transform="translate(160 612) scale(.45)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z"/>
+</g>
+<use href="#hl" transform="matrix(-1 0 0 1 400 0)"/>
+</svg>

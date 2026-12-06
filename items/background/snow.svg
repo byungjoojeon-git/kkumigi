@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 0 560 640">
+<!-- 눈 나라 -->
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5b4fc"/><stop offset="1" stop-color="#e7f5ff"/></linearGradient></defs>
+<rect x="-80" y="0" width="560" height="640" fill="url(#s)"/>
+<path d="M-80 380 L-20 300 L40 380Z M360 380 L420 290 L480 380Z" fill="#dbe4ff"/>
+<path d="M-38 324 L-20 300 L-2 324 L-12 318 L-20 326 L-28 318Z M402 318 L420 290 L438 318 L428 312 L420 320 L412 312Z" fill="#fff"/>
+<g><path d="M-50 520 L-20 430 L10 520Z" fill="#2f9e44"/><path d="M-44 470 L-20 410 L4 470Z" fill="#37b24d"/><path d="M-20 410 L-34 446 Q-20 438 -6 446Z M-44 470 Q-32 462 -20 470 Q-8 462 4 470 L-2 456 Q-20 448 -38 456Z" fill="#fff"/><rect x="-26" y="520" width="12" height="20" fill="#8d5a3b"/></g>
+<g><path d="M390 520 L420 420 L450 520Z" fill="#2f9e44"/><path d="M396 466 L420 400 L444 466Z" fill="#37b24d"/><path d="M420 400 L406 438 Q420 430 434 438Z M396 466 Q408 458 420 466 Q432 458 444 466 L438 452 Q420 444 402 452Z" fill="#fff"/><rect x="414" y="520" width="12" height="20" fill="#8d5a3b"/></g>
+<path d="M-80 520 Q60 490 200 516 Q340 490 480 520 L480 640 L-80 640Z" fill="#fff"/>
+<path d="M-80 560 Q100 540 200 556 Q320 536 480 560" stroke="#d0ebff" stroke-width="4" fill="none"/>
+<g transform="translate(440 590)"><circle r="22" fill="#fff" stroke="#d0ebff" stroke-width="2"/><circle cy="-32" r="15" fill="#fff" stroke="#d0ebff" stroke-width="2"/><circle cx="-5" cy="-35" r="2.2" fill="#343a40"/><circle cx="5" cy="-35" r="2.2" fill="#343a40"/><path d="M0 -30 L10 -28 L0 -26Z" fill="#ff922b"/><path d="M-14 -20 Q0 -14 14 -20 L14 -14 Q0 -8 -14 -14Z" fill="#ff6b6b"/></g>
+<g fill="#fff"><circle cx="-60" cy="60" r="4"/><circle cx="-10" cy="150" r="3"/><circle cx="30" cy="40" r="3.5"/><circle cx="-40" cy="250" r="3"/><circle cx="380" cy="50" r="4"/><circle cx="440" cy="130" r="3"/><circle cx="350" cy="210" r="3.5"/><circle cx="460" cy="250" r="3"/><circle cx="10" cy="400" r="3"/><circle cx="380" cy="460" r="3"/><circle cx="120" cy="30" r="3"/><circle cx="290" cy="40" r="3"/></g>
+<g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M-30 100 l0 20 M-38.7 105 l17.4 10 M-38.7 115 l17.4 -10"/><path d="M420 190 l0 24 M409.6 196 l20.8 12 M409.6 208 l20.8 -12"/><path d="M40 210 l0 16 M33 214 l14 8 M33 222 l14 -8"/></g>
+</svg>

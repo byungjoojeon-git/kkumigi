@@ -3,14 +3,11 @@
 <path class="c" fill="#ff8cc6" d="M138 380 L262 380 L344 590 Q200 630 56 590Z"/>
 <path class="cl" fill="#ffc7e3" opacity=".55" d="M164 400 L236 400 L284 598 Q200 616 116 598Z"/>
 <path class="cd" fill="#c76d9a" d="M56 590 Q200 630 344 590 L340 579 Q200 618 60 579Z"/>
-<polygon class="c" fill="#ff8cc6" points="94.7,289.8 135.8,298.5 110.0,419.8 68.9,411.1"/>
-<polygon class="c" fill="#ff8cc6" points="305.3,289.8 264.2,298.5 290.0,419.8 331.1,411.1"/>
-<polygon class="cl" fill="#ffc7e3" points="71.8,397.4 112.9,406.1 110.0,419.8 68.9,411.1"/>
-<polygon class="cl" fill="#ffc7e3" points="328.2,397.4 287.1,406.1 290.0,419.8 331.1,411.1"/>
+<g id="sl"><clipPath id="cs"><path d="M150 289 C140 292 128 294 120 295 C106 299 97 306 94 322 C93 340 91 356 90 370 C89 386 88 402 87 416 L115 421 C115 404 116 394 118 380 C119 368 121 356 124 346 C125 338 127 334 132 333 Q138 337 144 337 L150 300Z"/></clipPath><path class="c" fill="#ff8cc6" d="M150 289 C140 292 128 294 120 295 C106 299 97 306 94 322 C93 340 91 356 90 370 C89 386 88 402 87 416 L115 421 C115 404 116 394 118 380 C119 368 121 356 124 346 C125 338 127 334 132 333 Q138 337 144 337 L150 300Z"/><g clip-path="url(#cs)"><path class="cl" fill="#ffc7e3" d="M72.9 417.2 L128.9 423.8 L129.7 407.8 L73.8 401.3Z"/></g></g><use href="#sl" transform="matrix(-1 0 0 1 400 0)"/>
 <path class="c" fill="#ff8cc6" d="M148 306 Q200 314 252 306 L262 380 L200 420 L138 380Z"/>
 <path class="cd" fill="#c76d9a" d="M138 376 L200 414 L262 376 L262 384 L200 424 L138 384Z"/>
-<path class="cl" fill="#ffc7e3" d="M100 300 Q150 286 200 302 Q250 286 300 300 L298 326 Q250 312 200 328 Q150 312 102 326Z"/>
-<path d="M102 326 Q150 312 200 328 Q250 312 298 326" stroke="#fff" stroke-width="2.5" fill="none" opacity=".8"/>
+<path class="cl" fill="#ffc7e3" d="M93 306 Q150 286 200 302 Q250 286 307 306 L304 332 Q250 314 200 328 Q150 314 96 332Z"/>
+<path d="M96 332 Q150 314 200 328 Q250 314 304 332" stroke="#fff" stroke-width="2.5" fill="none" opacity=".8"/>
 <circle class="cd" fill="#c76d9a" cx="200" cy="418" r="8"/><circle class="cl" fill="#ffc7e3" cx="200" cy="418" r="4"/>
 <circle cx="150" cy="520" r="2.5" fill="#fff"/><circle cx="250" cy="540" r="2.5" fill="#fff"/><circle cx="200" cy="580" r="2.5" fill="#fff"/>
 </svg>

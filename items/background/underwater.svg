@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 0 560 640">
+<!-- 바닷속 -->
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#74d3f2"/><stop offset="1" stop-color="#1c7ed6"/></linearGradient></defs>
+<rect x="-80" y="0" width="560" height="640" fill="url(#w)"/>
+<path d="M-80 40 L60 0 L120 0 L-20 60Z M280 0 L340 0 L480 70 L480 110Z" fill="#fff" opacity=".18"/>
+<path d="M-80 560 Q60 530 200 556 Q340 530 480 556 L480 640 L-80 640Z" fill="#ffe3a3"/>
+<path d="M-40 560 Q-60 500 -36 450 Q-14 400 -40 350 M-10 560 Q8 510 -12 470 Q-30 430 -6 390" stroke="#2fb67c" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M440 560 Q460 500 436 450 Q414 410 440 360 M410 560 Q392 516 412 480" stroke="#20c997" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M380 560 q-6 -30 10 -46 q10 20 -2 46Z M402 560 q4 -24 18 -30 q2 22 -10 30Z" fill="#ff8787"/>
+<g transform="translate(-30 200)"><ellipse rx="26" ry="16" fill="#ffd43b"/><path d="M22 0 L42 -14 L42 14Z" fill="#ffd43b"/><circle cx="-12" cy="-4" r="4" fill="#343a40"/><path d="M-4 -14 Q4 0 -4 14" stroke="#fab005" stroke-width="3" fill="none"/></g>
+<g transform="translate(430 300) scale(-1 1)"><ellipse rx="22" ry="14" fill="#ff922b"/><path d="M18 0 L36 -12 L36 12Z" fill="#ff922b"/><circle cx="-10" cy="-4" r="3.5" fill="#343a40"/><path d="M-2 -12 Q4 0 -2 12 M8 -11 Q14 0 8 11" stroke="#fff" stroke-width="3" fill="none"/></g>
+<g transform="translate(420 140)"><ellipse rx="16" ry="10" fill="#f783ac"/><path d="M13 0 L26 -9 L26 9Z" fill="#f783ac"/><circle cx="-7" cy="-3" r="3" fill="#343a40"/></g>
+<g fill="none" stroke="#fff" stroke-width="3" opacity=".8"><circle cx="-50" cy="120" r="10"/><circle cx="-36" cy="90" r="6"/><circle cx="-44" cy="66" r="4"/><circle cx="450" cy="230" r="9"/><circle cx="462" cy="200" r="5"/><circle cx="20" cy="300" r="7"/><circle cx="380" cy="420" r="8"/><circle cx="392" cy="396" r="4"/></g>
+<path transform="translate(40 600)" d="M0 -14 L4 -4 L14 -4 L6 3 L9 14 L0 7 L-9 14 L-6 3 L-14 -4 L-4 -4Z" fill="#ff6b6b"/>
+<path d="M300 600 a14 14 0 0 1 28 0Z" fill="#fff0f6"/><path d="M314 600 L304 588 M314 600 L314 586 M314 600 L324 588" stroke="#fcc2d7" stroke-width="2"/>
+</svg>

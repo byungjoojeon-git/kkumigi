@@ -1,16 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
-<!-- 그림 그릴 때 쓰는 밑그림. 이 위에 그리고, 다 그리면 아래 "밑그림" 묶음은 지운다. -->
+<!-- 그림 그릴 때 쓰는 밑그림. 이 위에 그리고, 다 그리면 아래 "밑그림" 묶음은 지운다. (몸 모양은 js/doll.js 와 같다) -->
 <g id="guide-delete-me" opacity=".35">
- <rect x="164" y="488" width="26" height="116" rx="12" fill="#f6d2b6"/><rect x="210" y="488" width="26" height="116" rx="12" fill="#f6d2b6"/>
+ <rect x="164" y="488" width="26" height="120" rx="12" fill="#f6d2b6"/><rect x="210" y="488" width="26" height="120" rx="12" fill="#f6d2b6"/>
  <ellipse cx="172" cy="606" rx="24" ry="12" fill="#c94f8a"/><ellipse cx="228" cy="606" rx="24" ry="12" fill="#c94f8a"/>
- <rect x="100" y="296" width="28" height="144" rx="14" transform="rotate(12 114 300)" fill="#f6d2b6"/>
- <rect x="272" y="296" width="28" height="144" rx="14" transform="rotate(-12 286 300)" fill="#f6d2b6"/>
- <circle cx="86" cy="436" r="15" fill="#f6d2b6"/><circle cx="314" cy="436" r="15" fill="#f6d2b6"/>
- <rect x="182" y="236" width="36" height="66" rx="12" fill="#f6d2b6"/>
- <path d="M150 292 Q200 300 250 292 L262 380 L250 500 L150 500 L138 380Z" fill="#f6d2b6"/>
+ <circle cx="100" cy="440" r="14" fill="#f6d2b6"/><circle cx="300" cy="440" r="14" fill="#f6d2b6"/>
+ <path fill="#f6d2b6" d="M200 236 L182 236 L181 266 C178 282 160 288 134 293 C114 296 99 304 97 322 C96 340 94 356 93 370 C92 386 91 404 90 424 L90 430 L111 432 C112 412 113 396 115 380 C116 368 118 356 121 346 C122 338 124 333 129 330 Q135 334 141 336 L138 380 L150 500 L200 500Z M200 236 L218 236 L219 266 C222 282 240 288 266 293 C286 296 301 304 303 322 C304 340 306 356 307 370 C308 386 309 404 310 424 L310 430 L289 432 C288 412 287 396 285 380 C284 368 282 356 279 346 C278 338 276 333 271 330 Q265 334 259 336 L262 380 L250 500 L200 500Z"/>
  <ellipse cx="200" cy="172" rx="80" ry="92" fill="#f2c9a8" stroke="#999" stroke-dasharray="6 4"/>
  <circle cx="167" cy="170" r="8" fill="#555"/><circle cx="233" cy="170" r="8" fill="#555"/>
  <path d="M185 226 Q200 236 215 226" stroke="#a55" stroke-width="4" fill="none"/>
  <circle cx="124" cy="200" r="4" fill="red"/><circle cx="276" cy="200" r="4" fill="red"/>
+ <circle cx="101" cy="418" r="3" fill="blue"/><circle cx="299" cy="418" r="3" fill="blue"/>
 </g>
 </svg>

@@ -12,7 +12,7 @@
 <path d="M126 440 Q130 520 124 584 M150 420 Q150 500 146 590 M274 440 Q270 520 276 584 M250 420 Q250 500 254 590" stroke="#fff" stroke-width="1.5" fill="none" opacity=".45"/>
 <circle cx="120" cy="560" r="2" fill="#fff"/><circle cx="280" cy="556" r="2" fill="#fff"/><circle cx="150" cy="500" r="1.8" fill="#fff"/><circle cx="252" cy="510" r="1.8" fill="#fff"/>
 <path class="c" fill="#3bc9db" d="M146 296 Q200 306 254 296 L260 352 Q200 362 140 352Z"/>
-<path class="cl" fill="#9be7f0" opacity=".6" d="M120 300 Q134 290 150 296 L146 322 Q130 318 118 322Z M280 300 Q266 290 250 296 L254 322 Q270 318 282 322Z"/>
+<g id="sl"><path class="cl" fill="#9be7f0" opacity=".6" d="M92 324 Q112 316 134 328 Q132 342 127 352 Q106 362 84 354 Q86 338 92 324Z"/><path d="M84 354 Q106 362 127 352" stroke="#ffd43b" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M92 324 Q112 316 134 328" stroke="#ffd43b" stroke-width="2.5" fill="none" stroke-linecap="round"/></g><use href="#sl" transform="matrix(-1 0 0 1 400 0)"/>
 <path fill="#ffd43b" d="M140 346 Q200 356 260 346 L260 354 Q200 364 140 354Z"/>
 <path fill="#ffd43b" d="M138 368 Q200 378 262 368 L262 380 Q200 390 138 380Z"/>
 <circle cx="200" cy="380" r="7" fill="#e64980"/><circle cx="200" cy="380" r="3" fill="#fff"/>

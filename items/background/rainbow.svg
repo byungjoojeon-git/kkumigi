@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 0 560 640">
+<!-- 무지개 하늘 -->
+<defs><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#74c0fc"/><stop offset="1" stop-color="#e7f5ff"/></linearGradient></defs>
+<rect x="-80" y="0" width="560" height="640" fill="url(#r)"/>
+<g fill="none" stroke-width="22"><path d="M-60 520 A260 260 0 0 1 460 520" stroke="#ff6b6b"/><path d="M-38 520 A238 238 0 0 1 438 520" stroke="#ffa94d"/><path d="M-16 520 A216 216 0 0 1 416 520" stroke="#ffd43b"/><path d="M6 520 A194 194 0 0 1 394 520" stroke="#69db7c"/><path d="M28 520 A172 172 0 0 1 372 520" stroke="#4dabf7"/><path d="M50 520 A150 150 0 0 1 350 520" stroke="#9775fa"/></g>
+<g fill="#fff"><ellipse cx="-40" cy="510" rx="60" ry="34"/><ellipse cx="10" cy="520" rx="50" ry="30"/><ellipse cx="-70" cy="530" rx="40" ry="24"/><ellipse cx="440" cy="510" rx="60" ry="34"/><ellipse cx="390" cy="520" rx="50" ry="30"/><ellipse cx="470" cy="530" rx="40" ry="24"/>
+<ellipse cx="0" cy="110" rx="44" ry="18"/><ellipse cx="30" cy="100" rx="30" ry="16"/><ellipse cx="400" cy="160" rx="40" ry="16"/></g>
+<path d="M-80 560 Q200 520 480 560 L480 640 L-80 640Z" fill="#b2f2bb"/>
+<g><circle cx="-40" cy="590" r="6" fill="#ff8cc0"/><circle cx="-26" cy="604" r="6" fill="#ffd43b"/><circle cx="430" cy="596" r="6" fill="#b197fc"/><circle cx="446" cy="584" r="6" fill="#ff8cc0"/></g>
+<g fill="#fff"><path transform="translate(-50 250) scale(.9)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z"/><path transform="translate(450 280) scale(1.1)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z"/></g>
+</svg>

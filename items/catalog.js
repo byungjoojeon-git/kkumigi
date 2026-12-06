@@ -26,7 +26,8 @@ window.CATALOG = {
   categories: [
     {
       id: "hair", name: "머리", pick: "one", order: 60, thumb: "face", default: ["long"],
-      colors: ["#6b3e26", "#2b1d16", "#e8b84a", "#ff8cc0", "#9b6bd8", "#5fa8e8", "#c9c9d6"],
+      // "rainbow" 는 무지개색 (js/items.js 의 RAINBOW)
+      colors: ["#6b3e26", "#2b1d16", "#e8b84a", "#ff8cc0", "#9b6bd8", "#5fa8e8", "#c9c9d6", "#f8f6f0", "rainbow"],
       items: [
         { id: "long",     name: "긴 생머리", file: "hair/long.svg" },
         { id: "twin",     name: "양갈래",   file: "hair/twin.svg" },
@@ -67,6 +68,7 @@ window.CATALOG = {
         { id: "glitter",  name: "반짝이 신발", file: "shoes/glitter.svg", colors: ["#b98cff", "#ff7eb6", "#e8344e", "#ffd34d", "#74c0fc", "#4c6ef5", "#38d9a9", "#343a40"] },
         { id: "boots",    name: "장화",       file: "shoes/boots.svg",    colors: ["#ffd34d", "#ff7eb6", "#e8344e", "#74c0fc", "#4c6ef5", "#b98cff", "#38d9a9", "#343a40"] },
         { id: "ballet",   name: "발레 슈즈",  file: "shoes/ballet.svg",   colors: ["#ffd6e8", "#ffb3d1", "#ffd34d", "#a5d8ff", "#d0bfff", "#f1f3f5"] },
+        { id: "heels",    name: "뾰족구두",   file: "shoes/heels.svg",    colors: ["#e8344e", "#ff7eb6", "#c94f8a", "#ffd34d", "#74c0fc", "#4c6ef5", "#b98cff", "#38d9a9", "#343a40", "#f1f3f5"] },
       ],
     },
     {
@@ -129,7 +131,7 @@ window.CATALOG = {
       ],
     },
     {
-      id: "bracelet", name: "팔찌", pick: "zero-or-one", order: 25, default: [], thumbBox: "63 392 52 52",
+      id: "bracelet", name: "팔찌", pick: "zero-or-one", order: 25, default: [], thumbBox: "75 394 52 52",
       items: [
         { id: "beads",  name: "구슬 팔찌", file: "bracelet/beads.svg",  colors: ["#ff7eb6", "#b98cff", "#4dabf7", "#ffd34d", "#51cf66", "#ff6b6b"] },
         { id: "pearl",  name: "진주 팔찌", file: "bracelet/pearl.svg" },
@@ -158,6 +160,14 @@ window.CATALOG = {
         { id: "flower", name: "꽃밭",   file: "background/flower.svg" },
         { id: "space",  name: "우주",   file: "background/space.svg" },
         { id: "castle", name: "성",     file: "background/castle.svg" },
+        { id: "underwater", name: "바닷속",   file: "background/underwater.svg" },
+        { id: "snow",       name: "눈 나라",  file: "background/snow.svg" },
+        { id: "candy",      name: "사탕 나라", file: "background/candy.svg" },
+        { id: "rainbow",    name: "무지개",   file: "background/rainbow.svg" },
+        { id: "forest",     name: "숲 속",    file: "background/forest.svg" },
+        { id: "night",      name: "밤하늘",   file: "background/night.svg" },
+        { id: "room",       name: "내 방",    file: "background/room.svg" },
+        { id: "park",       name: "놀이공원", file: "background/park.svg" },
       ],
     },
   ],

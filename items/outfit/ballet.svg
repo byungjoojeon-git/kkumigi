@@ -10,10 +10,9 @@
 <path class="c" fill="#ffb3d1" d="M156 314 L152 292 L160 292 L163 312Z M244 314 L248 292 L240 292 L237 312Z"/>
 <!-- 어깨 망사 소매 -->
 <g opacity=".75">
-<path class="cl" fill="#ffd6e8" d="M128 296 Q140 280 160 288 Q166 300 160 314 Q150 326 138 320 Q124 314 128 296Z"/>
-<path class="cl" fill="#ffd6e8" d="M272 296 Q260 280 240 288 Q234 300 240 314 Q250 326 262 320 Q276 314 272 296Z"/>
+<g id="ms"><path class="cl" fill="#ffd6e8" d="M154 291 C130 282 100 287 95 309 C93 326 110 334 126 328 C138 323 146 310 156 302Z"/></g><use href="#ms" transform="matrix(-1 0 0 1 400 0)"/>
 </g>
-<path d="M134 312 Q146 306 158 312 M242 312 Q254 306 266 312" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/>
+<path d="M100 322 Q114 316 128 322 M300 322 Q286 316 272 322" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/>
 <!-- 가슴 레이스 -->
 <g fill="#fff" opacity=".9">
 <circle cx="156" cy="314" r="4"/><circle cx="164" cy="309" r="4"/><circle cx="172" cy="306" r="4"/><circle cx="180" cy="308" r="4"/><circle cx="188" cy="313" r="4"/><circle cx="196" cy="318" r="4"/>
