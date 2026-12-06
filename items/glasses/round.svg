@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<path fill="#fff" opacity=".25" d="M148 170 A19 19 0 1 0 186 170 A19 19 0 1 0 148 170Z"/><path class="c" fill="#ff4f8b" fill-rule="evenodd" d="M143 170 A24 24 0 1 0 191 170 A24 24 0 1 0 143 170Z M148 170 A19 19 0 1 0 186 170 A19 19 0 1 0 148 170Z"/><path class="c" fill="#ff4f8b" d="M143 163 L121 159 L121 165 L143 169Z"/>
+<g transform="matrix(-1 0 0 1 400 0)"><path fill="#fff" opacity=".25" d="M148 170 A19 19 0 1 0 186 170 A19 19 0 1 0 148 170Z"/><path class="c" fill="#ff4f8b" fill-rule="evenodd" d="M143 170 A24 24 0 1 0 191 170 A24 24 0 1 0 143 170Z M148 170 A19 19 0 1 0 186 170 A19 19 0 1 0 148 170Z"/><path class="c" fill="#ff4f8b" d="M143 163 L121 159 L121 165 L143 169Z"/></g>
+<path class="c" fill="#ff4f8b" d="M189 165 Q200 157 211 165 L211 170 Q200 163 189 170Z"/>
+</svg>

@@ -12,6 +12,7 @@
 //    order    : 겹치는 순서. 숫자가 클수록 위에 그려진다.
 //               (몸 10, 얼굴 사진 40 은 앱이 그린다)
 //    thumb    : "face" 이면 고르는 칸 그림에 얼굴을 깔아서 보여 준다
+//    thumbBox : 고르는 칸 그림에서 보여 줄 부분 "x y 가로 세로" (없으면 그림 크기에 맞춤)
 //    colors   : 색 고르기 목록 (그림에서 class="c" 인 부분이 바뀐다)
 //    default  : 처음에 골라져 있는 것
 //
@@ -36,14 +37,36 @@ window.CATALOG = {
       ],
     },
     {
+      // 옷 색: 맨 앞이 그 옷의 기본 색, 뒤는 분홍·빨강·주황·노랑·연두·민트·하늘·파랑·보라·흰색 중에서
       id: "outfit", name: "옷", pick: "one", order: 20, default: ["princess"],
       items: [
-        { id: "princess", name: "공주 드레스", file: "outfit/princess.svg", colors: ["#ff7eb6", "#b98cff", "#7cc8ff", "#ffd34d", "#ff6b6b", "#69db7c"] },
-        { id: "hanbok",   name: "한복",       file: "outfit/hanbok.svg",   colors: ["#ff5c8a", "#4dabf7", "#9775fa", "#ff922b", "#51cf66"] },
-        { id: "onepiece", name: "원피스",     file: "outfit/onepiece.svg", colors: ["#7cc8ff", "#ff8cc0", "#ffd34d", "#b98cff", "#69db7c"] },
-        { id: "overalls", name: "멜빵바지",   file: "outfit/overalls.svg", colors: ["#5b8fd6", "#ff8cc0", "#ffa94d", "#69db7c"] },
-        { id: "pajama",   name: "잠옷",       file: "outfit/pajama.svg",   colors: ["#b9a4ff", "#7cc8ff", "#ff8cc0", "#69db7c"] },
-        { id: "ballet",   name: "발레복",     file: "outfit/ballet.svg",   colors: ["#ffb3d1", "#b9a4ff", "#8fd3ff", "#fff3b0"] },
+        { id: "princess", name: "공주 드레스", file: "outfit/princess.svg", colors: ["#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "hanbok",   name: "한복",       file: "outfit/hanbok.svg",   colors: ["#ff5c8a", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "onepiece", name: "원피스",     file: "outfit/onepiece.svg", colors: ["#7cc8ff", "#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "overalls", name: "멜빵바지",   file: "outfit/overalls.svg", colors: ["#5b8fd6", "#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#74c0fc", "#b98cff", "#f1f3f5"] },
+        { id: "pajama",   name: "잠옷",       file: "outfit/pajama.svg",   colors: ["#b9a4ff", "#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#f1f3f5"] },
+        { id: "ballet",   name: "발레복",     file: "outfit/ballet.svg",   colors: ["#ffb3d1", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        // 공주풍 드레스 (캐릭터 그림이 아니라 색과 모양만 참고한 직접 그린 그림)
+        { id: "ice",      name: "얼음 공주",   file: "outfit/ice.svg",      colors: ["#8fd3ff", "#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "mermaid",  name: "인어 공주",   file: "outfit/mermaid.svg",  colors: ["#20c997", "#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "golden",   name: "황금 무도회", file: "outfit/golden.svg",   colors: ["#ffc83d", "#ff7eb6", "#ff6b6b", "#ffa94d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "glass",    name: "유리구두",   file: "outfit/glass.svg",    colors: ["#a5d8ff", "#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "apple",    name: "사과 공주",   file: "outfit/apple.svg",    colors: ["#ffd43b", "#ff7eb6", "#ff6b6b", "#ffa94d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "rose",     name: "장미 공주",   file: "outfit/rose.svg",     colors: ["#ff8cc6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "desert",   name: "사막 공주",   file: "outfit/desert.svg",   colors: ["#3bc9db", "#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+      ],
+    },
+    {
+      id: "shoes", name: "신발", pick: "one", order: 15, default: ["flat"],
+      items: [
+        { id: "flat",     name: "플랫",       file: "shoes/flat.svg",     colors: ["#c94f8a", "#ff7eb6", "#e8344e", "#ffd34d", "#74c0fc", "#4c6ef5", "#b98cff", "#38d9a9", "#343a40", "#f1f3f5"] },
+        { id: "maryjane", name: "메리제인",   file: "shoes/maryjane.svg", colors: ["#e8344e", "#ff7eb6", "#c94f8a", "#ffd34d", "#74c0fc", "#4c6ef5", "#b98cff", "#38d9a9", "#343a40", "#f1f3f5"] },
+        { id: "sneaker",  name: "운동화",     file: "shoes/sneaker.svg",  colors: ["#74c0fc", "#ff7eb6", "#ff6b6b", "#ffd34d", "#38d9a9", "#4c6ef5", "#b98cff", "#343a40", "#f1f3f5"] },
+        { id: "glass",    name: "유리구두",   file: "shoes/glass.svg" },
+        { id: "ribbon",   name: "리본 구두",  file: "shoes/ribbon.svg",   colors: ["#ff7eb6", "#e8344e", "#ffd34d", "#74c0fc", "#4c6ef5", "#b98cff", "#38d9a9", "#343a40", "#f1f3f5"] },
+        { id: "glitter",  name: "반짝이 신발", file: "shoes/glitter.svg", colors: ["#b98cff", "#ff7eb6", "#e8344e", "#ffd34d", "#74c0fc", "#4c6ef5", "#38d9a9", "#343a40"] },
+        { id: "boots",    name: "장화",       file: "shoes/boots.svg",    colors: ["#ffd34d", "#ff7eb6", "#e8344e", "#74c0fc", "#4c6ef5", "#b98cff", "#38d9a9", "#343a40"] },
+        { id: "ballet",   name: "발레 슈즈",  file: "shoes/ballet.svg",   colors: ["#ffd6e8", "#ffb3d1", "#ffd34d", "#a5d8ff", "#d0bfff", "#f1f3f5"] },
       ],
     },
     {
@@ -68,6 +91,12 @@ window.CATALOG = {
         { id: "rainbow", name: "무지개 구슬", file: "necklace/rainbow.svg" },
         { id: "choker",  name: "리본 초커",   file: "necklace/choker.svg", colors: ["#b98cff", "#ff4f8b", "#4dabf7", "#2b1d16"] },
         { id: "flower",  name: "꽃 목걸이",   file: "necklace/flower.svg" },
+        { id: "butterfly", name: "나비 목걸이", file: "necklace/butterfly.svg", colors: ["#4dabf7", "#ff7eb6", "#b98cff", "#ffd34d", "#51cf66", "#ff6b6b"] },
+        { id: "moon",      name: "달 목걸이",   file: "necklace/moon.svg",      colors: ["#ffd34d", "#c9c9d6", "#ff8cc0", "#b98cff"] },
+        { id: "ribbon",    name: "리본 목걸이", file: "necklace/ribbon.svg",    colors: ["#ff7eb6", "#b98cff", "#4dabf7", "#ff6b6b", "#ffd34d", "#51cf66"] },
+        { id: "gem",       name: "보석 목걸이", file: "necklace/gem.svg",       colors: ["#e64980", "#9775fa", "#4dabf7", "#20c997", "#ff6b6b", "#ffd34d"] },
+        { id: "candy",     name: "사탕 목걸이", file: "necklace/candy.svg" },
+        { id: "crown",     name: "왕관 목걸이", file: "necklace/crown.svg" },
       ],
     },
     {
@@ -79,6 +108,35 @@ window.CATALOG = {
         { id: "strawberry", name: "딸기",   file: "earring/strawberry.svg" },
         { id: "flower",     name: "꽃",     file: "earring/flower.svg", colors: ["#b98cff", "#ff8cc0", "#ffd34d"] },
         { id: "hoop",       name: "링",     file: "earring/hoop.svg" },
+        { id: "butterfly",  name: "나비",   file: "earring/butterfly.svg", colors: ["#4dabf7", "#ff7eb6", "#b98cff", "#ffd34d", "#51cf66"] },
+        { id: "moon",       name: "달",     file: "earring/moon.svg",      colors: ["#ffd34d", "#c9c9d6", "#ff8cc0", "#b98cff"] },
+        { id: "ribbon",     name: "리본",   file: "earring/ribbon.svg",    colors: ["#ff7eb6", "#b98cff", "#4dabf7", "#ff6b6b", "#ffd34d"] },
+        { id: "gem",        name: "보석",   file: "earring/gem.svg",       colors: ["#9775fa", "#e64980", "#4dabf7", "#20c997", "#ff6b6b", "#ffd34d"] },
+        { id: "cherry",     name: "체리",   file: "earring/cherry.svg" },
+        { id: "tassel",     name: "술",     file: "earring/tassel.svg",    colors: ["#ff4f8b", "#b98cff", "#4dabf7", "#ffd34d", "#51cf66", "#ff922b"] },
+      ],
+    },
+    {
+      id: "glasses", name: "안경", pick: "zero-or-one", order: 65, thumb: "face", default: [],
+      colors: ["#ff4f8b", "#b98cff", "#4dabf7", "#ffd34d", "#51cf66", "#ff922b", "#e8b84a", "#2b1d16"],
+      items: [
+        { id: "round",      name: "동그란 안경", file: "glasses/round.svg" },
+        { id: "heart",      name: "하트 안경",   file: "glasses/heart.svg" },
+        { id: "star",       name: "별 안경",     file: "glasses/star.svg" },
+        { id: "cateye",     name: "고양이 안경", file: "glasses/cateye.svg" },
+        { id: "sunglasses", name: "선글라스",    file: "glasses/sunglasses.svg", colors: ["#2b1d16", "#ff4f8b", "#b98cff", "#4dabf7", "#ffd34d", "#f1f3f5"] },
+        { id: "square",     name: "네모 안경",   file: "glasses/square.svg" },
+      ],
+    },
+    {
+      id: "bracelet", name: "팔찌", pick: "zero-or-one", order: 25, default: [], thumbBox: "63 392 52 52",
+      items: [
+        { id: "beads",  name: "구슬 팔찌", file: "bracelet/beads.svg",  colors: ["#ff7eb6", "#b98cff", "#4dabf7", "#ffd34d", "#51cf66", "#ff6b6b"] },
+        { id: "pearl",  name: "진주 팔찌", file: "bracelet/pearl.svg" },
+        { id: "charm",  name: "하트 팔찌", file: "bracelet/charm.svg",  colors: ["#ff4f8b", "#b98cff", "#4dabf7", "#ffd34d"] },
+        { id: "bangle", name: "금 팔찌",   file: "bracelet/bangle.svg", colors: ["#ffc928", "#c9c9d6", "#ff7eb6", "#b98cff", "#4dabf7"] },
+        { id: "flower", name: "꽃 팔찌",   file: "bracelet/flower.svg", colors: ["#ff8cc0", "#b98cff", "#ffd34d", "#74c0fc", "#fff"] },
+        { id: "ribbon", name: "리본 팔찌", file: "bracelet/ribbon.svg", colors: ["#b98cff", "#ff7eb6", "#4dabf7", "#ff6b6b", "#ffd34d"] },
       ],
     },
     {

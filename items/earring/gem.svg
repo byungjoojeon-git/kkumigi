@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<line x1="124" y1="200" x2="124" y2="212" stroke="#e0a800" stroke-width="2"/><circle cx="124" cy="199" r="4" fill="#ffd34d" stroke="#e0a800" stroke-width="1.5"/><path class="c" fill="#9775fa" d="M124 211 Q137 228 124 239 Q111 228 124 211Z"/><ellipse class="cl" fill="#cbbcfc" cx="120.5" cy="227" rx="2.4" ry="4.5"/>
+<g transform="matrix(-1 0 0 1 400 0)"><line x1="124" y1="200" x2="124" y2="212" stroke="#e0a800" stroke-width="2"/><circle cx="124" cy="199" r="4" fill="#ffd34d" stroke="#e0a800" stroke-width="1.5"/><path class="c" fill="#9775fa" d="M124 211 Q137 228 124 239 Q111 228 124 211Z"/><ellipse class="cl" fill="#cbbcfc" cx="120.5" cy="227" rx="2.4" ry="4.5"/></g>
+</svg>

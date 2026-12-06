@@ -7,18 +7,18 @@ export const FACE = { cx: 200, cy: 172, rx: 80, ry: 92 }; // 얼굴 사진이 �
 export const GUIDE = { eyeL: [167, 170], eyeR: [233, 170], mouth: [200, 226] }; // 눈·입 자리
 export const DEFAULT_SKIN = "#f6d2b6";
 
+// 신발은 몸에 그리지 않는다 (꾸미기 "신발" 칸, items/shoes/).
+// 목·어깨·몸통은 한 덩어리로 그려서 목 → 어깨 → 팔이 부드럽게 이어진다.
 export function bodyMarkup(skin) {
   const d = shade(skin, -0.1);
   return `
-<rect fill="${skin}" x="164" y="488" width="26" height="116" rx="12"/>
-<rect fill="${skin}" x="210" y="488" width="26" height="116" rx="12"/>
-<ellipse cx="172" cy="606" rx="24" ry="12" fill="#c94f8a"/><ellipse cx="228" cy="606" rx="24" ry="12" fill="#c94f8a"/>
+<rect fill="${skin}" x="164" y="488" width="26" height="120" rx="12"/>
+<rect fill="${skin}" x="210" y="488" width="26" height="120" rx="12"/>
 <rect fill="${skin}" x="100" y="296" width="28" height="144" rx="14" transform="rotate(12 114 300)"/>
 <rect fill="${skin}" x="272" y="296" width="28" height="144" rx="14" transform="rotate(-12 286 300)"/>
 <circle fill="${skin}" cx="86" cy="436" r="15"/><circle fill="${skin}" cx="314" cy="436" r="15"/>
-<rect fill="${skin}" x="182" y="236" width="36" height="66" rx="12"/>
-<ellipse fill="${d}" cx="200" cy="262" rx="17" ry="7" opacity=".6"/>
-<path fill="${skin}" d="M150 292 Q200 300 250 292 L262 380 L250 500 L150 500 L138 380Z"/>`;
+<path fill="${skin}" d="M182 236 L218 236 L219 266 Q221 284 240 290 Q276 292 294 302 Q302 312 296 322 Q280 330 255 332 L262 380 L250 500 L150 500 L138 380 L145 332 Q120 330 104 322 Q98 312 106 302 Q124 292 160 290 Q179 284 181 266Z"/>
+<ellipse fill="${d}" cx="200" cy="264" rx="19" ry="8" opacity=".5"/>`;
 }
 
 // 사진이 없을 때 쓰는 그림 얼굴 (눈·입이 GUIDE 자리에 있다)

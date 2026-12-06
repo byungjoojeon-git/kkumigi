@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 사과 공주 드레스: 파란 몸판, 빨간 무늬 부푼 소매, 세운 흰 깃 (색 고르기는 치마) -->
+<g data-part="back"><path fill="#fff" stroke="#dee2e6" stroke-width="2" d="M170 300 Q138 272 142 232 Q170 246 188 292Z M230 300 Q262 272 258 232 Q230 246 212 292Z"/></g><!--/back-->
+<path class="c" fill="#ffd43b" d="M140 380 L260 380 L334 592 Q200 630 66 592Z"/>
+<path class="cd" fill="#c7a52e" opacity=".35" d="M176 400 L144 604 L154 606 L184 400Z M224 400 L256 606 L246 604 L216 400Z"/>
+<path class="cd" fill="#c7a52e" d="M66 592 Q200 630 334 592 L331 581 Q200 618 69 581Z"/>
+<path fill="#3b5bdb" d="M150 292 L172 296 L176 322 L224 322 L228 296 L250 292 L262 380 L256 402 L144 402 L138 380Z"/>
+<path fill="#ff6b6b" d="M176 322 L224 322 L222 330 L178 330Z"/>
+<path d="M188 340 L212 352 M212 340 L188 352 M188 360 L212 372 M212 360 L188 372" stroke="#ff6b6b" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse fill="#4c6ef5" cx="140" cy="306" rx="32" ry="26"/><ellipse fill="#4c6ef5" cx="260" cy="306" rx="32" ry="26"/>
+<ellipse fill="#ff6b6b" cx="130" cy="300" rx="5" ry="13" transform="rotate(-20 130 300)"/><ellipse fill="#ff6b6b" cx="148" cy="306" rx="5" ry="13" transform="rotate(10 148 306)"/>
+<ellipse fill="#ff6b6b" cx="270" cy="300" rx="5" ry="13" transform="rotate(20 270 300)"/><ellipse fill="#ff6b6b" cx="252" cy="306" rx="5" ry="13" transform="rotate(-10 252 306)"/>
+<path fill="#ff6b6b" d="M144 398 Q200 406 256 398 L256 408 Q200 416 144 408Z"/>
+<path fill="#ff6b6b" d="M200 404 L182 394 L182 416Z M200 404 L218 394 L218 416Z"/><circle cx="200" cy="404" r="5" fill="#e03131"/>
+</svg>

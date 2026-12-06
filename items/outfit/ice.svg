@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 얼음 공주 드레스: 반투명 망토, 비치는 긴 소매, 반짝이는 몸판 -->
+<g data-part="back"><path class="cl" fill="#c9ecff" opacity=".6" d="M146 296 Q200 312 254 296 Q300 420 358 626 Q200 654 42 626 Q100 420 146 296Z"/><path d="M80 560 l0 -16 M73 556 l14 -8 M73 548 l14 8 M318 560 l0 -16 M311 556 l14 -8 M311 548 l14 8 M104 470 l0 -12 M99 467 l10 -6 M99 461 l10 6 M296 470 l0 -12 M291 467 l10 -6 M291 461 l10 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".9"/></g><!--/back-->
+<path class="c" fill="#8fd3ff" d="M144 412 L256 412 L318 592 Q200 630 82 592Z"/>
+<path class="cl" fill="#c9ecff" opacity=".55" d="M194 418 L214 418 L250 607 L212 611Z"/>
+<path class="cl" fill="#c9ecff" opacity=".35" d="M160 420 L176 420 L142 606 L118 600Z"/>
+<path class="cd" fill="#6fa5c7" d="M82 592 Q200 630 318 592 L315 581 Q200 618 85 581Z"/>
+<polygon class="cl" fill="#c9ecff" opacity=".6" points="96,290 136,298 112,420 70,410"/>
+<polygon class="cl" fill="#c9ecff" opacity=".6" points="304,290 264,298 288,420 330,410"/>
+<path d="M70 410 L112 420 L90 436Z M330 410 L288 420 L310 436Z" class="cl" fill="#c9ecff" opacity=".8"/>
+<path class="c" fill="#8fd3ff" d="M150 302 Q176 294 200 308 Q224 294 250 302 L262 380 L256 418 L144 418 L138 380Z"/>
+<path class="cl" fill="#c9ecff" opacity=".75" d="M170 326 l8 10 l-8 10 l-8 -10Z M200 330 l8 10 l-8 10 l-8 -10Z M230 326 l8 10 l-8 10 l-8 -10Z M185 352 l8 10 l-8 10 l-8 -10Z M215 352 l8 10 l-8 10 l-8 -10Z M170 378 l8 10 l-8 10 l-8 -10Z M200 382 l8 10 l-8 10 l-8 -10Z M230 378 l8 10 l-8 10 l-8 -10Z"/>
+<path class="cd" fill="#6fa5c7" d="M144 410 Q200 418 256 410 L256 420 Q200 428 144 420Z"/>
+<path d="M150 500 l0 -16 M143 496 l14 -8 M143 488 l14 8 M246 540 l0 -16 M239 536 l14 -8 M239 528 l14 8 M180 580 l0 -12 M175 577 l10 -6 M175 571 l10 6 M220 470 l0 -12 M215 467 l10 -6 M215 461 l10 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="120" cy="590" r="3" fill="#fff"/><circle cx="276" cy="592" r="3" fill="#fff"/><circle cx="200" cy="520" r="2.5" fill="#fff"/><circle cx="170" cy="450" r="2.5" fill="#fff"/><circle cx="262" cy="600" r="2" fill="#fff"/>
+</svg>

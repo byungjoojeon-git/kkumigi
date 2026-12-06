@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 인어 공주 드레스: 조개 몸판 + 비늘 무늬 꼬리 치마 (색 고르기는 치마) -->
+<path class="c" fill="#20c997" d="M140 398 L260 398 Q264 470 244 536 Q252 576 308 598 Q290 610 270 600 Q256 612 238 602 Q220 614 200 604 Q180 614 162 602 Q144 612 130 600 Q110 610 92 598 Q148 576 156 536 Q136 470 140 398Z"/>
+<path class="cl" fill="#7fe3c9" opacity=".7" d="M158 544 Q144 582 100 598 L124 601 Q150 586 172 552Z M242 544 Q256 582 300 598 L276 601 Q250 586 228 552Z M194 556 L206 556 L209 602 L191 602Z"/>
+<path fill="none" stroke="#fff" stroke-width="2" opacity=".4" d="M150 420 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 M158 440 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 M150 460 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 M158 480 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 M154 500 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 M162 520 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0 q8 8 16 0"/>
+<path fill="#b197fc" d="M150 292 Q200 300 250 292 L262 380 L258 404 L142 404 L138 380Z"/>
+<path fill="#9775fa" opacity=".5" d="M150 292 L160 294 L156 404 L142 404 L138 380Z M250 292 L240 294 L244 404 L258 404 L262 380Z"/>
+<path fill="#d0bfff" d="M176 340 L154 316 Q164 296 176 298 Q188 296 198 316Z M224 340 L202 316 Q212 296 224 298 Q236 296 246 316Z"/>
+<path d="M176 340 L162 306 M176 340 L176 299 M176 340 L190 306 M224 340 L210 306 M224 340 L224 299 M224 340 L238 306" stroke="#9775fa" stroke-width="2" fill="none"/>
+<circle cx="146" cy="401" r="5" fill="#fff"/><circle cx="158" cy="403" r="5" fill="#fff"/><circle cx="170" cy="404" r="5" fill="#fff"/><circle cx="182" cy="405" r="5" fill="#fff"/><circle cx="194" cy="405" r="5" fill="#fff"/><circle cx="206" cy="405" r="5" fill="#fff"/><circle cx="218" cy="405" r="5" fill="#fff"/><circle cx="230" cy="404" r="5" fill="#fff"/><circle cx="242" cy="403" r="5" fill="#fff"/><circle cx="254" cy="401" r="5" fill="#fff"/>
+<circle cx="130" cy="600" r="3" fill="#fff"/><circle cx="270" cy="604" r="3" fill="#fff"/><circle cx="214" cy="470" r="2.5" fill="#fff"/>
+</svg>

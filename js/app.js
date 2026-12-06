@@ -32,7 +32,8 @@ function render() {
 
 function renderTabs() {
   const nav = $("#cats");
-  nav.style.setProperty("--n", cats.length);
+  // 종류가 7개보다 많으면 두 줄로 (단추가 너무 작아지지 않게)
+  nav.style.setProperty("--n", cats.length > 7 ? Math.ceil(cats.length / 2) : cats.length);
   nav.innerHTML = cats.map((c) =>
     `<button class="cat${c.id === activeCat ? " on" : ""}" data-cat="${c.id}">
        <img src="items/${esc(c.icon || c.id + "/_icon.svg")}" alt="" onerror="this.style.visibility='hidden'">${esc(c.name)}</button>`).join("");

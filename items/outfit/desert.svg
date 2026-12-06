@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 사막 공주 의상: 짧은 윗옷, 금색 허리띠, 풍성한 바지, 금색 신발 -->
+<path class="c" fill="#3bc9db" d="M138 372 L262 372 L272 450 Q280 540 246 588 L208 588 Q206 520 200 470 Q194 520 192 588 L154 588 Q120 540 128 450Z"/>
+<path class="cd" fill="#2e9caa" opacity=".4" d="M160 400 Q140 480 166 580 L172 580 Q150 480 168 400Z M240 400 Q260 480 234 580 L228 580 Q250 480 232 400Z"/>
+<path class="cl" fill="#9be7f0" opacity=".45" d="M140 380 Q120 470 150 586 L132 560 Q112 470 132 400Z M260 380 Q280 470 250 586 L268 560 Q288 470 268 400Z"/>
+<rect x="152" y="580" width="42" height="14" rx="6" fill="#ffd43b"/><rect x="206" y="580" width="42" height="14" rx="6" fill="#ffd43b"/>
+<path fill="#ffd43b" d="M146 608 Q160 594 186 600 Q196 600 202 590 Q204 610 180 616 Q154 618 146 608Z"/>
+<path fill="#ffd43b" d="M254 608 Q240 594 214 600 Q204 600 198 590 Q196 610 220 616 Q246 618 254 608Z"/>
+<!-- 비치는 겉치마: 바지 위에 둘러 앞이 살짝 열림 -->
+<path class="cl" fill="#9be7f0" opacity=".5" d="M136 378 Q200 388 264 378 Q290 470 304 582 Q270 596 236 590 Q222 520 206 392 L194 392 Q178 520 164 590 Q130 596 96 582 Q110 470 136 378Z"/>
+<path d="M96 582 Q130 596 164 590 M236 590 Q270 596 304 582" stroke="#ffd43b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M126 440 Q130 520 124 584 M150 420 Q150 500 146 590 M274 440 Q270 520 276 584 M250 420 Q250 500 254 590" stroke="#fff" stroke-width="1.5" fill="none" opacity=".45"/>
+<circle cx="120" cy="560" r="2" fill="#fff"/><circle cx="280" cy="556" r="2" fill="#fff"/><circle cx="150" cy="500" r="1.8" fill="#fff"/><circle cx="252" cy="510" r="1.8" fill="#fff"/>
+<path class="c" fill="#3bc9db" d="M146 296 Q200 306 254 296 L260 352 Q200 362 140 352Z"/>
+<path class="cl" fill="#9be7f0" opacity=".6" d="M120 300 Q134 290 150 296 L146 322 Q130 318 118 322Z M280 300 Q266 290 250 296 L254 322 Q270 318 282 322Z"/>
+<path fill="#ffd43b" d="M140 346 Q200 356 260 346 L260 354 Q200 364 140 354Z"/>
+<path fill="#ffd43b" d="M138 368 Q200 378 262 368 L262 380 Q200 390 138 380Z"/>
+<circle cx="200" cy="380" r="7" fill="#e64980"/><circle cx="200" cy="380" r="3" fill="#fff"/>
+</svg>

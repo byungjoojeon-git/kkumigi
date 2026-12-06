@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
-<path class="c" fill="#ff7eb6" d="M148 290 Q200 310 252 290 L264 382 L338 556 Q200 590 62 556 L136 382Z"/>
-<path class="cd" fill="#ff5fa2" d="M62 556 Q200 590 338 556 L344 568 Q200 604 56 568Z"/>
+<path class="c" fill="#ff7eb6" d="M148 290 Q200 310 252 290 L264 382 L340 590 Q200 630 60 590 L136 382Z"/>
+<path class="cd" fill="#ff5fa2" d="M60 590 Q200 630 340 590 L336 579 Q200 618 64 579Z"/>
+<circle cx="100" cy="562" r="7" fill="#fff" opacity=".85"/><circle cx="150" cy="572" r="7" fill="#fff" opacity=".85"/><circle cx="200" cy="576" r="7" fill="#fff" opacity=".85"/><circle cx="250" cy="572" r="7" fill="#fff" opacity=".85"/><circle cx="300" cy="562" r="7" fill="#fff" opacity=".85"/>
 <circle cx="150" cy="450" r="7" fill="#fff" opacity=".85"/><circle cx="200" cy="470" r="7" fill="#fff" opacity=".85"/><circle cx="250" cy="450" r="7" fill="#fff" opacity=".85"/><circle cx="120" cy="520" r="7" fill="#fff" opacity=".85"/><circle cx="175" cy="530" r="7" fill="#fff" opacity=".85"/><circle cx="230" cy="530" r="7" fill="#fff" opacity=".85"/><circle cx="285" cy="520" r="7" fill="#fff" opacity=".85"/><circle cx="200" cy="410" r="7" fill="#fff" opacity=".85"/>
 <rect x="134" y="372" width="132" height="20" rx="8" fill="#fff4a8"/>
 <path d="M200 382 L176 366 L176 398Z M200 382 L224 366 L224 398Z" fill="#ffd34d"/><circle cx="200" cy="382" r="8" fill="#ffb400"/>

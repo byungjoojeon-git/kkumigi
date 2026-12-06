@@ -88,6 +88,11 @@ function measure(cat, it, skin) {
     thumbBox.set(k, "-40 40 480 480");
     return thumbBox.get(k);
   }
+  // 종류에 thumbBox 가 있으면 그 부분만 크게 보여 준다 (팔찌처럼 양쪽이 멀리 떨어진 것)
+  if (cat.thumbBox) {
+    thumbBox.set(k, cat.thumbBox);
+    return cat.thumbBox;
+  }
   let m = document.getElementById("measure");
   if (!m) {
     m = document.createElementNS("http://www.w3.org/2000/svg", "svg");

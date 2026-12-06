@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 황금 무도회 드레스: 어깨가 드러난 몸판, 큰 치마, 겹 드레이프 -->
+<path class="c" fill="#ffc83d" d="M138 378 L262 378 L346 590 Q200 630 54 590Z"/>
+<path class="cd" fill="#d9a12a" opacity=".35" d="M170 420 L132 604 L142 606 L178 420Z M230 420 L268 604 L258 606 L222 420Z M198 430 L197 608 L203 608 L202 430Z"/>
+<path class="cd" fill="#d9a12a" d="M54 590 Q200 630 346 590 L342 579 Q200 618 58 579Z"/>
+<path class="cl" fill="#ffe08a" opacity=".85" d="M138 380 L262 380 L294 462 Q270 488 246 468 Q224 496 200 474 Q176 496 154 468 Q130 488 106 462Z"/>
+<path class="cd" fill="#d9a12a" opacity=".4" d="M106 462 Q130 488 154 468 Q176 496 200 474 Q224 496 246 468 Q270 488 294 462 L294 468 Q270 494 246 474 Q224 502 200 480 Q176 502 154 474 Q130 494 106 468Z"/>
+<circle class="cd" fill="#d9a12a" cx="154" cy="470" r="6"/><circle class="cd" fill="#d9a12a" cx="246" cy="470" r="6"/>
+<path class="c" fill="#ffc83d" d="M108 304 Q130 296 154 306 L152 330 Q130 320 106 328Z M292 304 Q270 296 246 306 L248 330 Q270 320 294 328Z"/>
+<path class="cd" fill="#d9a12a" opacity=".5" d="M106 322 Q130 314 152 324 L152 330 Q130 320 106 328Z M294 322 Q270 314 248 324 L248 330 Q270 320 294 328Z"/>
+<path class="c" fill="#ffc83d" d="M148 306 Q200 314 252 306 L262 380 L200 412 L138 380Z"/>
+<path class="cd" fill="#d9a12a" opacity=".4" d="M190 312 L210 312 L206 404 L200 408 L194 404Z"/>
+<path d="M148 306 Q200 314 252 306" stroke="#fff3c4" stroke-width="4" fill="none"/>
+<circle cx="150" cy="560" r="3" fill="#fff"/><circle cx="250" cy="566" r="3" fill="#fff"/><circle cx="110" cy="590" r="2.5" fill="#fff"/><circle cx="292" cy="588" r="2.5" fill="#fff"/><circle cx="200" cy="520" r="2.5" fill="#fff"/>
+</svg>

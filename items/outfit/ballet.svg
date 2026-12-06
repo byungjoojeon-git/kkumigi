@@ -1,9 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
-<path class="c" fill="#ffb3d1" d="M152 290 Q200 300 248 290 L258 380 L246 470 Q200 488 154 470 L142 380Z"/>
-<path fill="#fff" opacity=".5" d="M160 290 L168 276 M240 290 L232 276" stroke="#ffb3d1" stroke-width="6"/>
-<circle class="cl" fill="#ffd6e8" cx="312.0" cy="458.0" r="14"/><circle class="cl" fill="#ffd6e8" cx="305.2" cy="466.9" r="14"/><circle class="cl" fill="#ffd6e8" cx="285.8" cy="474.7" r="14"/><circle class="cl" fill="#ffd6e8" cx="256.0" cy="480.5" r="14"/><circle class="cl" fill="#ffd6e8" cx="219.4" cy="483.6" r="14"/><circle class="cl" fill="#ffd6e8" cx="180.6" cy="483.6" r="14"/><circle class="cl" fill="#ffd6e8" cx="144.0" cy="480.5" r="14"/><circle class="cl" fill="#ffd6e8" cx="114.2" cy="474.7" r="14"/><circle class="cl" fill="#ffd6e8" cx="94.8" cy="466.9" r="14"/><circle class="cl" fill="#ffd6e8" cx="88.0" cy="458.0" r="14"/><circle class="cl" fill="#ffd6e8" cx="94.8" cy="449.1" r="14"/><circle class="cl" fill="#ffd6e8" cx="114.2" cy="441.3" r="14"/><circle class="cl" fill="#ffd6e8" cx="144.0" cy="435.5" r="14"/><circle class="cl" fill="#ffd6e8" cx="180.6" cy="432.4" r="14"/><circle class="cl" fill="#ffd6e8" cx="219.4" cy="432.4" r="14"/><circle class="cl" fill="#ffd6e8" cx="256.0" cy="435.5" r="14"/><circle class="cl" fill="#ffd6e8" cx="285.8" cy="441.3" r="14"/><circle class="cl" fill="#ffd6e8" cx="305.2" cy="449.1" r="14"/>
-<ellipse class="cl" fill="#ffd6e8" cx="200" cy="456" rx="112" ry="28"/>
-<ellipse class="c" fill="#ffb3d1" cx="200" cy="446" rx="92" ry="20" opacity=".9"/>
-<path transform="translate(170 330) scale(0.8)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#fff"/><path transform="translate(226 360) scale(1)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#fff"/><path transform="translate(200 410) scale(0.7)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="#fff7b0"/>
-<path d="M170 300 Q200 316 230 300" stroke="#fff" stroke-width="4" fill="none" opacity=".7"/>
+<!-- 타이츠 -->
+<rect x="163" y="486" width="28" height="108" rx="13" fill="#ffe4ee" opacity=".55"/>
+<rect x="209" y="486" width="28" height="108" rx="13" fill="#ffe4ee" opacity=".55"/>
+<!-- 레오타드 -->
+<path class="c" fill="#ffb3d1" d="M151 316 Q168 302 186 311 Q200 320 214 311 Q232 302 249 316 L262 380 L256 440 L250 500 L150 500 L144 440 L138 380Z"/>
+<path class="cd" fill="#f08cb5" opacity=".45" d="M151 316 Q160 312 166 314 L160 380 L166 440 L146 440 L139 380Z M249 316 Q240 312 234 314 L240 380 L234 440 L254 440 L261 380Z"/>
+<path class="cl" fill="#ffd6e8" opacity=".7" d="M186 326 Q200 334 214 326 L210 430 L190 430Z"/>
+<!-- 어깨끈 -->
+<path class="c" fill="#ffb3d1" d="M156 314 L152 292 L160 292 L163 312Z M244 314 L248 292 L240 292 L237 312Z"/>
+<!-- 어깨 망사 소매 -->
+<g opacity=".75">
+<path class="cl" fill="#ffd6e8" d="M128 296 Q140 280 160 288 Q166 300 160 314 Q150 326 138 320 Q124 314 128 296Z"/>
+<path class="cl" fill="#ffd6e8" d="M272 296 Q260 280 240 288 Q234 300 240 314 Q250 326 262 320 Q276 314 272 296Z"/>
+</g>
+<path d="M134 312 Q146 306 158 312 M242 312 Q254 306 266 312" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/>
+<!-- 가슴 레이스 -->
+<g fill="#fff" opacity=".9">
+<circle cx="156" cy="314" r="4"/><circle cx="164" cy="309" r="4"/><circle cx="172" cy="306" r="4"/><circle cx="180" cy="308" r="4"/><circle cx="188" cy="313" r="4"/><circle cx="196" cy="318" r="4"/>
+<circle cx="204" cy="318" r="4"/><circle cx="212" cy="313" r="4"/><circle cx="220" cy="308" r="4"/><circle cx="228" cy="306" r="4"/><circle cx="236" cy="309" r="4"/><circle cx="244" cy="314" r="4"/>
+</g>
+<!-- 튀튀: 겹겹이 -->
+<path class="cd" fill="#f08cb5" opacity=".85" d="M144 434 Q124 454 62 482 Q74.5 499 87.1 488 Q99.6 504.3 112.2 492.7 Q124.7 508.5 137.3 496.3 Q149.8 511.5 162.4 498.7 Q174.9 513.3 187.5 499.9 Q200 513.9 212.5 499.9 Q225.1 513.3 237.6 498.7 Q250.2 511.5 262.7 496.3 Q275.3 508.5 287.8 492.7 Q300.4 504.3 312.9 488 Q325.5 499 338 482 Q276 454 256 434 Q200 442 144 434 Z"/>
+<path class="c" fill="#ffb3d1" opacity=".85" d="M144 434 Q124 454 76 472 Q88.4 486.9 100.8 477.8 Q113.2 492 125.6 482.2 Q138 495.8 150.4 485.4 Q162.8 498.4 175.2 487.4 Q187.6 499.7 200 488 Q212.4 499.7 224.8 487.4 Q237.2 498.4 249.6 485.4 Q262 495.8 274.4 482.2 Q286.8 492 299.2 477.8 Q311.6 486.9 324 472 Q276 454 256 434 Q200 442 144 434 Z"/>
+<path class="cl" fill="#ffd6e8" opacity=".8" d="M144 434 Q124 454 94 460 Q105.8 473.8 117.6 465.5 Q129.3 478.6 141.1 469.7 Q152.9 482.1 164.7 472.4 Q176.4 484.1 188.2 473.8 Q200 484.8 211.8 473.8 Q223.6 484.1 235.3 472.4 Q247.1 482.1 258.9 469.7 Q270.7 478.6 282.4 465.5 Q294.2 473.8 306 460 Q276 454 256 434 Q200 442 144 434 Z"/>
+<path fill="#fff" opacity=".45" d="M146 434 Q132 446 116 450 Q128 461.4 140 454.9 Q152 465.5 164 458.2 Q176 468 188 459.8 Q200 468.8 212 459.8 Q224 468 236 458.2 Q248 465.5 260 454.9 Q272 461.4 284 450 Q268 446 254 434 Q200 442 146 434 Z"/>
+<!-- 튀튀 주름 -->
+<g stroke="#fff" stroke-width="2" opacity=".45" fill="none" stroke-linecap="round">
+<path d="M160 440 L104 486"/><path d="M178 442 L146 494"/><path d="M200 443 L200 500"/><path d="M222 442 L254 494"/><path d="M240 440 L296 486"/>
+</g>
+<!-- 허리 리본 -->
+<path class="cd" fill="#f08cb5" d="M143 428 Q200 438 257 428 L256 442 Q200 452 144 442Z"/>
+<path class="cd" fill="#f08cb5" d="M196 438 L182 470 L191 472 L200 444Z M204 438 L218 470 L209 472 L200 444Z"/>
+<path class="c" fill="#ffb3d1" d="M200 437 Q176 414 164 424 Q158 444 200 440Z M200 437 Q224 414 236 424 Q242 444 200 440Z"/>
+<path class="cl" fill="#ffd6e8" d="M196 436 Q180 424 172 428 Q172 434 194 438Z M204 436 Q220 424 228 428 Q228 434 206 438Z"/>
+<circle cx="200" cy="437" r="7" fill="#fff"/><circle cx="200" cy="437" r="3.5" fill="#ffe680"/>
+<!-- 반짝이 -->
+<g fill="#fff">
+<path transform="translate(120 478) scale(.7)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z"/>
+<path transform="translate(280 476) scale(.8)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z"/>
+<path transform="translate(236 488) scale(.55)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z"/>
+<path transform="translate(160 474) scale(.6)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z"/>
+<path transform="translate(220 370) scale(.6)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z"/>
+<path transform="translate(178 396) scale(.5)" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z"/>
+</g>
+<circle cx="96" cy="490" r="2.5" fill="#fff"/><circle cx="304" cy="492" r="2.5" fill="#fff"/><circle cx="200" cy="474" r="2.5" fill="#fff"/><circle cx="140" cy="488" r="2" fill="#fff"/><circle cx="262" cy="486" r="2" fill="#fff"/>
 </svg>
