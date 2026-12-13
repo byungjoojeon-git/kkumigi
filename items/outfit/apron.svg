@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 앞치마 원피스: 흰 블라우스 + 긴 원피스 + 흰 앞치마와 허리 리본 (색 고르기는 원피스) -->
+<path class="c" fill="#6f8fe8" d="M200 316 L140 316 C133 318 128 324 128 331 L136 380 L146 430 L254 430 L264 380 L272 331 C272 324 267 318 260 316Z"/>
+<g id="sl"><path fill="#fff" stroke="#dee2e6" stroke-width="1.5" d="M150 289 C140 292 128 294 120 295 C106 299 97 306 94 322 C93 340 91 356 90 370 C89 380 89 390 88.5 398 L116.5 402 C117 394 118 386 118 380 C119 368 121 356 124 346 C125 338 128 331 133 328 L146 329 L150 300Z"/><path d="M88.5 392 L116.8 396" stroke="#dee2e6" stroke-width="2"/></g>
+<use href="#sl" transform="matrix(-1 0 0 1 400 0)"/>
+<path fill="#fff" stroke="#dee2e6" stroke-width="1.5" d="M146 290 Q200 304 254 290 L252 330 L148 330Z"/>
+<path fill="#f1f3f5" stroke="#dee2e6" stroke-width="1.5" d="M174 292 L200 320 L226 292 L236 300 L200 330 L164 300Z"/>
+<path class="c" fill="#6f8fe8" d="M138 378 L262 378 L318 594 Q200 626 82 594Z"/>
+<path class="cd" fill="#5470c9" opacity=".35" d="M150 400 L110 596 L120 598 L158 400Z M250 400 L290 598 L280 596 L242 400Z"/>
+<path class="c" fill="#6f8fe8" d="M150 312 L178 334 L222 334 L250 312 L262 380 L138 380Z"/>
+<path fill="#fff" stroke="#e9ecef" stroke-width="1.5" d="M150 390 Q200 400 250 390 L274 566 Q200 586 126 566Z"/>
+<path d="M176 400 L166 570 M224 400 L234 570" stroke="#e9ecef" stroke-width="2" fill="none"/>
+<path fill="#fff" stroke="#e9ecef" stroke-width="1.5" d="M138 378 Q200 390 262 378 L262 392 Q200 404 138 392Z"/>
+<path fill="#fff" stroke="#e9ecef" stroke-width="1.5" d="M142 386 L112 368 Q106 386 112 402Z M142 386 L120 420 L132 424Z"/>
+</svg>

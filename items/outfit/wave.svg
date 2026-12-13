@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 물결 무도회: 어깨에 감기는 주름 소매, 두 줄 물결 치마와 구슬 (직접 그린 그림) -->
+<path class="c" fill="#ffd43b" d="M200 316 L140 316 C133 318 128 324 128 331 L136 380 L146 430 L254 430 L264 380 L272 331 C272 324 267 318 260 316Z"/>
+<path class="c" fill="#ffd43b" d="M138 378 L262 378 L350 592 Q200 632 50 592Z"/>
+<path class="cd" fill="#d9a92a" opacity=".3" d="M172 404 L128 600 L138 602 L180 404Z M228 404 L272 602 L262 600 L220 404Z M197 410 L196 612 L204 612 L203 410Z"/>
+<path class="cl" fill="#ffe89a" opacity=".8" d="M118 446 Q140 482 162 456 Q181 486 200 460 Q219 486 238 456 Q260 482 282 446 L284 452 Q261 490 238 464 Q219 494 200 468 Q181 494 162 464 Q139 490 116 452Z"/>
+<path d="M116 452 Q139 490 162 464 Q181 494 200 468 Q219 494 238 464 Q261 490 284 452" stroke="#d9a92a" stroke-width="2.5" fill="none" opacity=".7"/>
+<path d="M78 534 Q106 576 136 544 Q168 584 200 550 Q232 584 264 544 Q294 576 322 534" stroke="#d9a92a" stroke-width="2.5" fill="none" opacity=".7"/>
+<path class="cl" fill="#ffe89a" opacity=".6" d="M80 528 Q106 568 136 538 Q168 578 200 544 Q232 578 264 538 Q294 568 320 528 L322 534 Q294 576 264 544 Q232 584 200 550 Q168 584 136 544 Q106 576 78 534Z"/>
+<g fill="#fff8d6"><circle cx="116" cy="452" r="5"/><circle cx="162" cy="464" r="5"/><circle cx="200" cy="468" r="5"/><circle cx="238" cy="464" r="5"/><circle cx="284" cy="452" r="5"/><circle cx="78" cy="534" r="6"/><circle cx="136" cy="544" r="6"/><circle cx="200" cy="550" r="6"/><circle cx="264" cy="544" r="6"/><circle cx="322" cy="534" r="6"/></g>
+<path class="cd" fill="#d9a92a" d="M50 592 Q200 632 350 592 L346 581 Q200 620 54 581Z"/>
+<path class="c" fill="#ffd43b" d="M148 306 Q200 316 252 306 L262 380 L200 402 L138 380Z"/>
+<path class="cd" fill="#d9a92a" opacity=".35" d="M192 314 L208 314 L205 396 L200 400 L195 396Z"/>
+<g id="sl"><path class="c" fill="#ffd43b" d="M152 302 Q124 294 96 310 Q90 328 98 346 Q122 334 148 340Z"/><path d="M97 322 Q122 310 150 314 M99 336 Q122 324 148 328" stroke="#d9a92a" stroke-width="2.5" fill="none" opacity=".6" stroke-linecap="round"/></g>
+<use href="#sl" transform="matrix(-1 0 0 1 400 0)"/>
+<path d="M150 306 Q200 318 250 306" stroke="#fff8d6" stroke-width="3" fill="none"/>
+</svg>

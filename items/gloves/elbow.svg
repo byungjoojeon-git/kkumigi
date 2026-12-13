@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 팔꿈치 장갑: 팔꿈치까지 오는 장갑 (왼쪽만 그리고 오른쪽은 거울 복제) -->
+<g id="gl">
+ <path class="c" fill="#f8f6f0" stroke="#000" stroke-opacity=".18" stroke-width="1.5" d="M91.5 374 C91 388 90 404 89 424 L89 433 L112 435 C113 412 114 396 115.5 374Z"/>
+ <circle class="c" fill="#f8f6f0" stroke="#000" stroke-opacity=".18" stroke-width="1.5" cx="100" cy="440" r="15.5"/>
+ <path class="cd" fill="#d8d4c8" d="M91.5 374 L115.5 374 L115 380 L91 380Z"/>
+ <path class="cd" fill="#d8d4c8" opacity=".6" d="M92 446 Q100 452 108 446 L108 449 Q100 455 92 449Z"/>
+</g>
+<use href="#gl" transform="matrix(-1 0 0 1 400 0)"/>
+</svg>

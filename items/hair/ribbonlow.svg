@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 리본 묶음머리: 뒤에서 낮게 묶어 한쪽 어깨 앞으로 넘긴 머리 + 큰 리본 (리본 색은 고정) -->
+<g data-part="back">
+ <path class="c" fill="#6b3e26" d="M200 56 C90 56 92 170 98 236 Q120 262 200 262 Q280 262 302 236 C308 170 310 56 200 56Z"/>
+</g>
+<g transform="translate(6 34)">
+<path class="c" fill="#6b3e26" d="M258 222 C292 236 308 266 306 300 C304 332 294 354 304 380 C280 370 270 346 274 314 C278 284 268 260 246 244Z"/>
+<path class="cd" fill="#4e2b1a" opacity=".35" d="M268 250 C288 270 294 300 288 332 C286 346 288 360 294 372 C282 360 278 344 282 326 C286 300 282 274 264 256Z"/>
+</g>
+<path class="c" fill="#6b3e26" d="M116 158 C106 44 294 44 284 158 C272 122 248 106 216 98 C194 118 152 126 116 158Z"/>
+<path class="c" fill="#6b3e26" d="M116 148 C106 190 110 226 122 248 L136 242 C126 214 126 182 134 148Z"/>
+<path class="c" fill="#6b3e26" d="M284 148 C294 190 290 222 280 240 L266 236 C274 210 274 180 266 148Z"/>
+<g transform="translate(274 268) rotate(-12) scale(.85)">
+ <path fill="#8ab4e8" d="M0 0 C-14 -26 -46 -24 -44 -2 C-42 20 -12 18 0 0Z M0 0 C14 -26 46 -24 44 -2 C42 20 12 18 0 0Z"/>
+ <path fill="#6b96d4" d="M-3 4 L-16 30 L-6 28Z M3 4 L14 32 L5 28Z"/>
+ <ellipse fill="#6b96d4" rx="10" ry="12"/>
+ <path d="M-36 -4 Q-22 -10 -10 -2 M36 -4 Q22 -10 10 -2" stroke="#fff" stroke-width="2.5" fill="none" opacity=".45" stroke-linecap="round"/>
+</g>
+</svg>

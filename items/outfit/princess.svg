@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 옷 안쪽 받침: 겨드랑이부터 허리까지 몸이 옷 밖으로 안 보이게 -->
+<path class="c" fill="#ff7eb6" d="M200 316 L140 316 C133 318 128 324 128 331 L136 380 L146 430 L254 430 L264 380 L272 331 C272 324 267 318 260 316Z"/>
 <path class="c" fill="#ff7eb6" d="M148 290 Q200 310 252 290 L264 382 L340 590 Q200 630 60 590 L136 382Z"/>
 <path class="cd" fill="#ff5fa2" d="M60 590 Q200 630 340 590 L336 579 Q200 618 64 579Z"/>
 <circle cx="100" cy="562" r="7" fill="#fff" opacity=".85"/><circle cx="150" cy="572" r="7" fill="#fff" opacity=".85"/><circle cx="200" cy="576" r="7" fill="#fff" opacity=".85"/><circle cx="250" cy="572" r="7" fill="#fff" opacity=".85"/><circle cx="300" cy="562" r="7" fill="#fff" opacity=".85"/>

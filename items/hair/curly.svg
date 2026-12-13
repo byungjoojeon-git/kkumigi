@@ -58,5 +58,4 @@
 <path class="cd" fill="#4e2b1a" opacity=".3" d="M115.0 268.5 q9.0 9.0 18.0 0 q-9.0 -3.8 -18.0 0Z M267.0 268.5 q9.0 9.0 18.0 0 q-9.0 -3.8 -18.0 0Z"/>
 <circle class="c" fill="#6b3e26" cx="130" cy="290" r="13"/><circle class="c" fill="#6b3e26" cx="270" cy="290" r="13"/>
 <path class="cd" fill="#4e2b1a" opacity=".3" d="M122.2 293.9 q7.8 7.8 15.6 0 q-7.8 -3.2 -15.6 0Z M262.2 293.9 q7.8 7.8 15.6 0 q-7.8 -3.2 -15.6 0Z"/>
-<path d="M150 92 Q200 74 250 92" stroke="#fff" stroke-width="6" fill="none" opacity=".22" stroke-linecap="round"/>
 </svg>

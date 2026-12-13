@@ -35,6 +35,9 @@ window.CATALOG = {
         { id: "bob",      name: "단발",     file: "hair/bob.svg" },
         { id: "bun",      name: "똥머리",   file: "hair/bun.svg" },
         { id: "curly",    name: "곱슬머리", file: "hair/curly.svg" },
+        { id: "ribbonlow", name: "리본 묶음머리", file: "hair/ribbonlow.svg" },
+        { id: "halfup",   name: "반묶음 웨이브", file: "hair/halfup.svg" },
+        { id: "wavybob",  name: "웨이브 단발", file: "hair/wavybob.svg" },
       ],
     },
     {
@@ -55,6 +58,10 @@ window.CATALOG = {
         { id: "apple",    name: "사과 공주",   file: "outfit/apple.svg",    colors: ["#ffd43b", "#ff7eb6", "#ff6b6b", "#ffa94d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
         { id: "rose",     name: "장미 공주",   file: "outfit/rose.svg",     colors: ["#ff8cc6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
         { id: "desert",   name: "사막 공주",   file: "outfit/desert.svg",   colors: ["#3bc9db", "#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "wave",     name: "물결 무도회", file: "outfit/wave.svg",     colors: ["#ffd43b", "#ff7eb6", "#ff6b6b", "#ffa94d", "#a9e34b", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#f1f3f5"] },
+        { id: "village",  name: "꽃마을 드레스", file: "outfit/village.svg", colors: ["#94c973", "#ff9e9e", "#ffc078", "#ffd34d", "#38d9a9", "#74c0fc", "#4c6ef5", "#b98cff", "#ff7eb6", "#f1f3f5"] },
+        { id: "apron",    name: "앞치마 원피스", file: "outfit/apron.svg",  colors: ["#6f8fe8", "#ff7eb6", "#ff6b6b", "#ffa94d", "#ffd34d", "#a9e34b", "#38d9a9", "#74c0fc", "#b98cff", "#343a40"] },
+        { id: "winter",   name: "겨울 망토",   file: "outfit/winter.svg",   colors: ["#b5283c", "#ff6b6b", "#ff7eb6", "#ffa94d", "#4c6ef5", "#74c0fc", "#38d9a9", "#b98cff", "#343a40", "#f1f3f5"] },
       ],
     },
     {
@@ -128,6 +135,17 @@ window.CATALOG = {
         { id: "cateye",     name: "고양이 안경", file: "glasses/cateye.svg" },
         { id: "sunglasses", name: "선글라스",    file: "glasses/sunglasses.svg", colors: ["#2b1d16", "#ff4f8b", "#b98cff", "#4dabf7", "#ffd34d", "#f1f3f5"] },
         { id: "square",     name: "네모 안경",   file: "glasses/square.svg" },
+      ],
+    },
+    {
+      // 장갑: 팔 위, 팔찌 아래. 색 16가지
+      id: "gloves", name: "장갑", pick: "zero-or-one", order: 22, default: [], thumbBox: "56 320 92 140",
+      colors: ["#f8f6f0", "#fff3bf", "#ffd34d", "#ffa94d", "#ff6b6b", "#e8344e", "#ff7eb6", "#ffb3d1", "#b98cff", "#d0bfff", "#74c0fc", "#4c6ef5", "#38d9a9", "#a9e34b", "#c9c9d6", "#343a40"],
+      items: [
+        { id: "long",  name: "긴 장갑",     file: "gloves/long.svg" },
+        { id: "elbow", name: "팔꿈치 장갑", file: "gloves/elbow.svg" },
+        { id: "short", name: "짧은 장갑",   file: "gloves/short.svg" },
+        { id: "lace",  name: "레이스 장갑", file: "gloves/lace.svg" },
       ],
     },
     {

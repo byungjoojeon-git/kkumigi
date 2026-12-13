@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 짧은 장갑: 손목까지 (왼쪽만 그리고 오른쪽은 거울 복제) -->
+<g id="gl">
+ <path class="c" fill="#f8f6f0" stroke="#000" stroke-opacity=".18" stroke-width="1.5" d="M89.5 414 L89 433 L112 435 L112.5 414Z"/>
+ <circle class="c" fill="#f8f6f0" stroke="#000" stroke-opacity=".18" stroke-width="1.5" cx="100" cy="440" r="15.5"/>
+ <path class="cd" fill="#d8d4c8" d="M89.5 414 L112.5 414 L112.3 420 L89.3 420Z"/>
+ <circle class="cd" fill="#d8d4c8" cx="101" cy="426" r="2.5"/>
+</g>
+<use href="#gl" transform="matrix(-1 0 0 1 400 0)"/>
+</svg>

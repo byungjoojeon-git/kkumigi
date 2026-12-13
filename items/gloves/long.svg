@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 긴 장갑: 위팔까지 오는 무도회 장갑 (왼쪽만 그리고 오른쪽은 거울 복제) -->
+<g id="gl">
+ <path class="c" fill="#f8f6f0" stroke="#000" stroke-opacity=".18" stroke-width="1.5" d="M95 334 C94 352 93 362 92 370 C91 386 90 404 89 424 L89 433 L112 435 C113 412 114 396 116 380 C117 368 119 356 122 346 L124 334Z"/>
+ <circle class="c" fill="#f8f6f0" stroke="#000" stroke-opacity=".18" stroke-width="1.5" cx="100" cy="440" r="15.5"/>
+ <path class="cd" fill="#d8d4c8" d="M95 334 L124 334 L123 341 L95 341Z"/>
+ <path d="M104 352 C102 380 100 404 99 426" stroke="#fff" stroke-width="3" fill="none" opacity=".45" stroke-linecap="round"/>
+ <path class="cd" fill="#d8d4c8" opacity=".6" d="M92 446 Q100 452 108 446 L108 449 Q100 455 92 449Z"/>
+</g>
+<use href="#gl" transform="matrix(-1 0 0 1 400 0)"/>
+</svg>

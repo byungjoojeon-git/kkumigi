@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640">
+<!-- 꽃마을 드레스: 어깨가 드러나는 부푼 소매, 뾰족한 허리, 앞이 갈라진 긴 치마 (직접 그린 그림) -->
+<path class="c" fill="#94c973" d="M200 316 L140 316 C133 318 128 324 128 331 L136 380 L146 430 L254 430 L264 380 L272 331 C272 324 267 318 260 316Z"/>
+<path class="c" fill="#94c973" d="M138 380 L262 380 L322 594 Q200 628 78 594Z"/>
+<path class="cd" fill="#6f9e52" opacity=".35" d="M160 400 L120 598 L130 600 L168 400Z M240 400 L280 600 L270 598 L232 400Z"/>
+<path class="cl" fill="#c8e6b2" d="M170 392 Q200 404 230 392 L222 470 Q214 530 200 572 Q186 530 178 470Z"/>
+<path class="cd" fill="#6f9e52" d="M78 594 Q200 628 322 594 L319 584 Q200 618 81 584Z"/>
+<path class="c" fill="#94c973" d="M148 304 Q200 318 252 304 L262 380 L200 410 L138 380Z"/>
+<path d="M170 316 L184 394 M230 316 L216 394 M200 320 L200 404" stroke="#6f9e52" stroke-width="2.5" fill="none" opacity=".55"/>
+<g id="pf"><path class="cl" fill="#c8e6b2" d="M152 300 C128 288 98 294 94 316 C92 336 112 344 130 336 C142 330 148 318 152 310Z"/><path d="M104 302 Q112 318 108 336 M120 296 Q126 314 122 336 M136 296 Q140 312 136 330" stroke="#94c973" stroke-width="2" fill="none" opacity=".7"/></g>
+<use href="#pf" transform="matrix(-1 0 0 1 400 0)"/>
+<path d="M150 305 Q200 320 250 305" stroke="#c8e6b2" stroke-width="3" fill="none"/>
+</svg>
